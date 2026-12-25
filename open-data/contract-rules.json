@@ -1,0 +1,1002 @@
+{
+  "name": "U.S. nurse contract rule pack",
+  "version": "1.1.0",
+  "sourcesLastRead": "2026-12-24",
+  "license": "Apache-2.0",
+  "notice": "Pattern check, not legal advice. Law outcomes by state, date and visa are in js/law.js.",
+  "levels": {
+    "red": {
+      "label": "A law speaks to this",
+      "order": 0
+    },
+    "yellow": {
+      "label": "Red flag",
+      "order": 1
+    },
+    "ask": {
+      "label": "Ask first",
+      "order": 2
+    },
+    "good": {
+      "label": "Good for you",
+      "order": 3
+    }
+  },
+  "lawDates": {
+    "nyStart": "2026-12-19",
+    "ctStart": "2026-10-01",
+    "caStart": "2027-01-01"
+  },
+  "rules": [
+    {
+      "id": "exit_fee",
+      "title": "You pay if you leave early",
+      "level": "yellow",
+      "all": [
+        "\\b(resign\\w*|leav(?:e|es|ing)|quit\\w*|terminat\\w*|breach\\w*|fail(?:s|ed|ure)? to (?:complete|fulfill|finish)|(?:before|prior to) (?:complet\\w+|the (?:end|expiration|completion))|not complet\\w+|early (?:exit|departure|termination)|ends? early|separat\\w+)\\b",
+        "(?:\\b(?:registered nurse|nurse|employee|worker|you|candidate|associate|applicant|contractor|beneficiary|clinician)\\b[^.;]{0,160}\\b(?:pay|repay|reimburse|owes?|liable|refund|forfeit\\w*|indebted)\\b|\\bliquidated damages\\b|\\bpromissory note\\b|\\b(?:breach|exit|quit|early[- ]termination|buy[- ]?out|cancellation) (?:fee|penalty)\\b)",
+        "(\\$|\\bUSD\\b|\\bdollars\\b|\\bdamages\\b|\\bnote\\b|\\bfees?\\b|\\bcosts?\\b|\\bexpenses?\\b|\\bbonus\\b|\\btuition\\b|\\bsum\\b|\\bamounts?\\b|\\bpenalty\\b)"
+      ],
+      "mark": "(?:\\b(?:registered nurse|nurse|employee|worker|you|candidate|associate|applicant|contractor|beneficiary|clinician)\\b[^.;]{0,160}\\b(?:pay|repay|reimburse|owes?|liable|refund|forfeit\\w*|indebted)\\b|\\bliquidated damages\\b|\\bpromissory note\\b|\\b(?:breach|exit|quit|early[- ]termination|buy[- ]?out|cancellation) (?:fee|penalty)\\b)",
+      "negatable": true,
+      "why": "This term charges you money for ending the job before a set date. It can make a bad job hard to leave.",
+      "ask": "Please tell me in writing the exact amount I would owe in each month, how you worked it out, and whether you will remove this term.",
+      "goodTitle": "Says you do not pay for leaving",
+      "sources": [
+        "paguirigan-2019",
+        "paguirigan-2020",
+        "nyag-acs"
+      ]
+    },
+    {
+      "id": "open_ended_damages",
+      "title": "The amount you could owe has no limit",
+      "level": "yellow",
+      "all": [
+        "\\b(lost profits?|loss of profits?|lost revenue|lost business|cost of (?:a )?replacement|replacement (?:costs?|hire|staff|worker)|recruit(?:ment|ing) costs?|consequential damages|all damages|any (?:and all )?damages)\\b",
+        "\\b(?:registered nurse|nurse|employee|worker|you|candidate|associate|applicant|contractor|beneficiary|clinician)\\b"
+      ],
+      "mark": "\\b(lost profits?|loss of profits?|lost revenue|lost business|cost of (?:a )?replacement|replacement (?:costs?|hire|staff|worker)|recruit(?:ment|ing) costs?|consequential damages|all damages|any (?:and all )?damages)\\b",
+      "negatable": true,
+      "why": "Lost profit and replacement costs are the employer's business risk. Written this way, nobody can tell you today what you might owe.",
+      "ask": "Please remove lost profits and replacement costs, or state a fixed maximum in dollars.",
+      "goodTitle": "Rules out open-ended damages",
+      "fact": "In a 2025 settlement, the New York Attorney General required one nurse staffing agency to stop claiming lost profits, overhead, attorney's fees and replacement hiring costs from nurses. That settlement binds that agency, not every employer.",
+      "sources": [
+        "nyag-aod"
+      ]
+    },
+    {
+      "id": "confession",
+      "title": "You admit the debt before anything happens",
+      "level": "yellow",
+      "all": [
+        "\\b(confess\\w* (?:of )?judgment|affidavit of confession|judgment by confession|entry of judgment)\\b"
+      ],
+      "mark": "\\b(confess\\w* (?:of )?judgment|affidavit of confession|judgment by confession|entry of judgment)\\b",
+      "negatable": true,
+      "why": "A confession of judgment lets the other side ask a court to record that you owe money, usually without a normal hearing first.",
+      "ask": "Please remove the confession of judgment. I will not sign one.",
+      "goodTitle": "Rules out a confession of judgment",
+      "fact": "The nurse contracts in Paguirigan v. Prompt Nursing were backed by a confession of judgment.",
+      "sources": [
+        "paguirigan-2019"
+      ]
+    },
+    {
+      "id": "loser_pays",
+      "title": "A dispute could cost you their legal bills",
+      "level": "yellow",
+      "all": [
+        "\\b(arbitrat\\w+|attorneys?['’]?s?['’]? fees|legal fees|costs of (?:collection|enforcement|litigation)|prevailing party|losing party)\\b",
+        "(?:\\b(?:registered nurse|nurse|employee|worker|you|candidate|associate|applicant|contractor|beneficiary|clinician)\\b[^.;]{0,140}\\b(?:pay|bear|reimburse|liable|responsible)\\b[^.;]{0,140}\\b(?:fees?|costs?)\\b|\\b(?:losing|non-prevailing|unsuccessful) party\\b[^.;]{0,80}\\b(?:pay|bear|reimburse|liable|responsible)\\b|\\bprevailing party\\b[^.;]{0,120}\\b(?:recover|entitled|award\\w*)\\b)"
+      ],
+      "mark": "\\b(losing party|non-prevailing party|unsuccessful party|prevailing party|attorneys?['’]?s?['’]? fees|legal fees|costs of (?:collection|enforcement|litigation)|arbitrat\\w+ (?:fees?|costs?)|costs? of (?:the )?arbitration)\\b",
+      "none": [
+        "labor certification|I-140|visa petition|immigration petition"
+      ],
+      "negatable": true,
+      "why": "If you lose, or even if you only complain, you may have to pay the employer's lawyers and the arbitrator. That stops many people from asking for help.",
+      "ask": "Please change this so each side pays its own lawyer and the employer pays the arbitration fees.",
+      "goodTitle": "You do not pay their legal costs",
+      "fact": "Loser-pays arbitration was one of the terms the New York Attorney General criticized in the 2025 nurse staffing settlement. There is no general ban on it.",
+      "sources": [
+        "nyag-aod"
+      ]
+    },
+    {
+      "id": "forced_arbitration",
+      "title": "You give up going to court",
+      "level": "ask",
+      "all": [
+        "\\b(binding arbitration|final and binding|submit\\w* to arbitration|resolved (?:exclusively |solely )?(?:by|through) (?:\\w+ )?arbitration|waive\\w* (?:the |any |all )?right to (?:a )?(?:jury|trial|court|class))\\b"
+      ],
+      "mark": "\\b(binding arbitration|final and binding|submit\\w* to arbitration|resolved (?:exclusively |solely )?(?:by|through) (?:\\w+ )?arbitration|waive\\w* (?:the |any |all )?right to (?:a )?(?:jury|trial|court|class))\\b",
+      "negatable": true,
+      "why": "Disputes go to a private arbitrator instead of a court. This is common in U.S. contracts, so what matters is who pays, where it happens and who picks the arbitrator.",
+      "ask": "Who pays for arbitration, in which city does it take place, and can I opt out?",
+      "goodTitle": "Keeps your right to go to court",
+      "sources": []
+    },
+    {
+      "id": "documents_held",
+      "title": "Someone else keeps your passport or papers",
+      "level": "red",
+      "all": [
+        "\\b(passport|immigration documents?|visa documents?|original documents?|green card|identity documents?|travel documents?|nursing licen[sc]e)\\b",
+        "\\b(?:hold|holds|held|keep|keeps|kept|retain\\w*|surrender\\w*|deposit\\w*|custody|safekeeping|hand over)\\b"
+      ],
+      "mark": "\\b(passport|immigration documents?|visa documents?|original documents?|green card|identity documents?|travel documents?|nursing licen[sc]e)\\b",
+      "none": [
+        "\\b(?:registered nurse|nurse|employee|worker|you|candidate|associate|applicant|contractor|beneficiary|clinician)\\b (?:shall|will|may|must) (?:always )?(?:keep|retain|hold)"
+      ],
+      "negatable": true,
+      "why": "Your passport and immigration papers are yours. Give copies, not originals.",
+      "ask": "Please confirm in writing that I keep my original passport and immigration documents at all times.",
+      "goodTitle": "You keep your own documents",
+      "fact": "Taking or holding someone's passport or immigration papers is a federal crime when it is done in connection with forced labor or trafficking, or to keep a trafficking victim from leaving. Not every case of holding a document is that crime.",
+      "sources": [
+        "usc-1592"
+      ]
+    },
+    {
+      "id": "immigration_threat",
+      "title": "Your visa is used as pressure",
+      "level": "red",
+      "all": [
+        "\\b(immigration (?:authorities|status|service|officials)|USCIS|ICE|deport\\w*|removal proceedings|visa sponsorship|sponsorship|embassy|home country)\\b",
+        "\\b(report\\w*|notify|notif\\w+|withdraw\\w*|revok\\w*|cancel\\w*|deport\\w*|return\\w* to)\\b",
+        "\\b(resign\\w*|leav(?:e|es|ing)|quit\\w*|breach\\w*|terminat\\w*|refus\\w*|complain\\w*|fail\\w*)\\b"
+      ],
+      "mark": "\\b(immigration (?:authorities|status|service|officials)|USCIS|ICE|deport\\w*|removal proceedings|sponsorship|embassy)\\b",
+      "negatable": true,
+      "why": "An employer may have real duties to tell the government when a job ends. A term that uses reporting or deportation to stop you from leaving is different, and it is a serious warning sign.",
+      "ask": "Please explain exactly what you would report, to whom, and which rule requires it.",
+      "goodTitle": "Does not use your visa as pressure",
+      "fact": "Federal forced labor law covers getting someone's work through threats of serious harm, which can include financial harm, or through abuse of the legal process. A contract term alone does not prove that crime.",
+      "sources": [
+        "usc-1589"
+      ]
+    },
+    {
+      "id": "sponsorship_costs",
+      "title": "You pay the employer's sponsorship costs",
+      "level": "yellow",
+      "all": [
+        "\\b(labor certification|prevailing wage|petition|I-140|sponsorship|immigration|visa|recruitment|placement|processing)\\b[^.;]{0,120}\\b(fees?|costs?|expenses?)\\b",
+        "\\b(?:registered nurse|nurse|employee|worker|you|candidate|associate|applicant|contractor|beneficiary|clinician)\\b[^.;]{0,160}\\b(?:pay|repay|reimburse|bear|responsible|owes?|liable|deduct\\w*)\\b"
+      ],
+      "mark": "\\b(labor certification|prevailing wage|petition|I-140|sponsorship|immigration|visa|recruitment|placement|processing)\\b[^.;]{0,120}\\b(fees?|costs?|expenses?)\\b",
+      "none": [
+        "\\b(?:employer|company|agency|hospital|facility|sponsor|recruiter|we)\\b (?:shall|will|agrees to|must) (?:pay|bear|cover)"
+      ],
+      "negatable": true,
+      "why": "Some sponsorship costs belong to the employer by law, and a contract cannot move them to you.",
+      "ask": "Please list every immigration cost, who pays it, and confirm that I will not pay or repay any cost of the labor certification.",
+      "goodTitle": "The employer carries sponsorship costs",
+      "sources": [
+        "cfr-656-12",
+        "dol-656-faq"
+      ]
+    },
+    {
+      "id": "clock_excludes",
+      "title": "Some of your work does not count toward the commitment",
+      "level": "yellow",
+      "all": [
+        "\\b(orientation|training|overtime|sick|leave|vacation|on[- ]call|unpaid|holiday|bench|between assignments)\\b",
+        "\\b(?:not|exclud\\w+|except)\\b[^.;]{0,60}\\b(?:count\\w*|credit\\w*|appl\\w+|includ\\w+|toward\\w*)\\b|\\b(?:commitment|term|period)\\b[^.;]{0,60}\\b(?:extend\\w*|exclud\\w*)\\b|\\bexclud\\w+[^.;]{0,60}\\b(?:orientation|training|overtime|leave|commitment|term|period)\\b",
+        "\\b(commitment|term|period|hours|obligation|requirement)\\b"
+      ],
+      "mark": "\\b(?:not|exclud\\w+|except|extend\\w*)\\b[^.;]{0,60}\\b(?:count\\w*|credit\\w*|appl\\w+|includ\\w+|toward\\w*|orientation|training|overtime|leave|commitment|term|period)\\b",
+      "why": "The commitment can last longer than it looks, because weeks you really worked are left out.",
+      "ask": "Please state my last commitment date as a calendar date, and count all paid hours, orientation included.",
+      "sources": []
+    },
+    {
+      "id": "owed_if_fired",
+      "title": "You pay even if they end the job",
+      "level": "yellow",
+      "all": [
+        "\\b(terminat\\w+|dismiss\\w*|laid off|layoff|discharg\\w+)\\b[^.;]{0,120}\\b(for any reason|with or without cause|without cause|by (?:the )?(?:employer|company|agency|either party)|whether voluntar\\w+ or involuntar\\w+)\\b|\\b(for any reason|regardless of (?:the )?reason|voluntar\\w+ or involuntar\\w+)\\b",
+        "\\b(pay|repay|reimburse|owes?|liable|damages|fee)\\b",
+        "\\b(?:registered nurse|nurse|employee|worker|you|candidate|associate|applicant|contractor|beneficiary|clinician)\\b"
+      ],
+      "mark": "\\b(for any reason|with or without cause|without cause|regardless of (?:the )?reason|voluntar\\w+ or involuntar\\w+)\\b",
+      "none": [
+        "\\b(?:employer|company|agency|hospital|facility|sponsor|recruiter|we)\\b (?:shall|will) pay"
+      ],
+      "negatable": true,
+      "why": "As written, you could owe money even when the employer decides to end your job.",
+      "ask": "Please add that I owe nothing if you end my employment without cause, or if I leave because you broke the agreement.",
+      "goodTitle": "You owe nothing if they end the job",
+      "fact": "The 2025 New York settlement required that agency to charge nothing when it ends the job without cause or the nurse resigns for a good reason.",
+      "sources": [
+        "nyag-aod"
+      ]
+    },
+    {
+      "id": "no_overtime",
+      "title": "Overtime pay may be missing",
+      "level": "red",
+      "all": [
+        "\\bovertime\\b|\\bhours (?:over|beyond|in excess of) (?:40|forty)\\b",
+        "\\b(straight[- ]time|regular (?:hourly )?rate|no (?:additional|extra|premium)|not (?:be )?(?:entitled|eligible|paid|receive)|waiv\\w+|included in)\\b"
+      ],
+      "mark": "\\b(overtime|hours (?:over|beyond|in excess of) (?:40|forty))\\b",
+      "none": [
+        "(one[- ]and[- ](?:a|one)[- ]half|(?<![\\d.])1\\.5(?!\\d)|time and (?:a|one)[- ]half)"
+      ],
+      "why": "Registered nurses paid by the hour should get at least one and a half times their regular rate for hours over 40 in a week. Some hospitals may use a different overtime system, and salaried nurses can be exempt.",
+      "ask": "Am I paid by the hour, and what is my rate for hours over 40 in a week?",
+      "sources": [
+        "dol-17n"
+      ]
+    },
+    {
+      "id": "pay_secrecy",
+      "title": "You may not talk about your pay",
+      "level": "red",
+      "all": [
+        "\\b(wages?|salary|salaries|compensation|pay|rate of pay)\\b",
+        "\\b(not|never|prohibit\\w*|refrain|confidential)\\b[^.;]{0,100}\\b(discuss\\w*|disclos\\w*|shar\\w+|reveal\\w*|tell)\\b|\\b(discuss\\w*|disclos\\w*|shar\\w+|reveal\\w*)\\b[^.;]{0,100}\\b(prohibit\\w*|not permitted|forbidden|confidential)\\b"
+      ],
+      "mark": "\\b(discuss\\w*|disclos\\w*|shar\\w+|reveal\\w*|confidential)\\b",
+      "none": [
+        "\\bpatient\\b"
+      ],
+      "why": "Most private-sector employees have the right to talk about their pay with co-workers, with or without a union.",
+      "ask": "Please remove the ban on discussing pay.",
+      "privateOnly": true,
+      "sources": [
+        "nlrb-wages",
+        "nlrb-covered"
+      ]
+    },
+    {
+      "id": "wage_deduction",
+      "title": "They can take money from your paycheck",
+      "level": "yellow",
+      "all": [
+        "\\b(deduct\\w*|withhold\\w*|set[- ]?off|offset)\\b",
+        "\\b(wages?|pay(?:check|roll)?|salary|compensation|final pay)\\b"
+      ],
+      "mark": "\\b(deduct\\w*|withhold\\w*|set[- ]?off|offset)\\b",
+      "none": [
+        "\\b(tax(?:es)?|social security|medicare|benefit(?:s)? premium|401)\\b"
+      ],
+      "negatable": true,
+      "why": "Taking a debt out of your last paycheck can leave you with less than the legal minimum for hours you already worked.",
+      "ask": "Please remove the right to deduct any claimed debt from my wages.",
+      "goodTitle": "No deductions from your pay",
+      "fact": "Under federal rules, minimum wage and overtime must reach you free and clear, not be handed back to the employer. Pay above that floor is not covered by this rule.",
+      "sources": [
+        "cfr-531-35"
+      ]
+    },
+    {
+      "id": "non_compete",
+      "title": "You may be blocked from other nursing jobs",
+      "level": "ask",
+      "all": [
+        "\\b(non[- ]?compet\\w+|not (?:accept|seek|perform|engage in|work (?:for|at|with))|shall not (?:accept|seek|work)|refrain from (?:accepting|working))\\b",
+        "\\b(compet\\w+|other (?:employer|facility|hospital|agency)|another (?:employer|facility|hospital|agency)|client|any (?:other )?(?:employer|facility|hospital))\\b"
+      ],
+      "mark": "\\b(non[- ]?compet\\w+|not (?:accept|seek|perform|engage in|work (?:for|at|with))|refrain from (?:accepting|working))\\b",
+      "why": "This limits where you can work after, or while, you have this job. State rules on this differ a lot, and we have not checked them all.",
+      "ask": "Please remove the limit on where I can work after this job, or tell me the exact places and end date.",
+      "sources": []
+    },
+    {
+      "id": "moving_terms",
+      "title": "They can change your hours, place or pay",
+      "level": "ask",
+      "all": [
+        "\\b(sole discretion|at any time|as needed|reserves? the right|may (?:assign|reassign|transfer|change|modify|adjust|reduce))\\b",
+        "\\b(assign\\w*|reassign\\w*|transfer\\w*|facilit\\w+|location|worksite|schedule|shift\\w*|hours|pay rate|rate of pay|compensation|unit)\\b"
+      ],
+      "mark": "\\b(sole discretion|at any time|as needed|reserves? the right|may (?:assign|reassign|transfer|change|modify|adjust|reduce))\\b",
+      "none": [
+        "\\bterminate\\b"
+      ],
+      "negatable": true,
+      "why": "The job you accept and the job you get could be different, while your commitment stays the same.",
+      "ask": "Please write in the facility, unit, shift and hourly rate, and let me leave without cost if they change.",
+      "goodTitle": "Limits changes to your job",
+      "sources": []
+    },
+    {
+      "id": "no_guaranteed_hours",
+      "title": "Your hours are not guaranteed",
+      "level": "ask",
+      "all": [
+        "\\b(no guarantee\\w*|not guarantee\\w*|does not guarantee|without guarantee|subject to (?:census|availability|need)|unpaid (?:time )?between assignments|low census)\\b"
+      ],
+      "mark": "\\b(no guarantee\\w*|not guarantee\\w*|does not guarantee|without guarantee|subject to (?:census|availability|need)|unpaid (?:time )?between assignments|low census)\\b",
+      "why": "You could be tied to this employer and still not get full-time pay.",
+      "ask": "How many paid hours a week do you guarantee, and what happens to my commitment if you cannot give them?",
+      "sources": []
+    },
+    {
+      "id": "good_sponsor_pays",
+      "title": "The employer pays sponsorship costs",
+      "level": "good",
+      "all": [
+        "\\b(?:employer|company|agency|hospital|facility|sponsor|recruiter|we)\\b[^.;]{0,60}\\b(?:shall|will|agrees to|must)\\b[^.;]{0,40}\\b(?:pay|bear|cover)\\b[^.;]{0,160}\\b(?:labor certification|petition|I-140|sponsorship|immigration|filing|attorney)\\b"
+      ],
+      "mark": "\\b(?:employer|company|agency|hospital|facility|sponsor|recruiter|we)\\b[^.;]{0,60}\\b(?:shall|will|agrees to|must)\\b[^.;]{0,40}\\b(?:pay|bear|cover)\\b",
+      "why": "Good. Check that no other clause makes you pay these costs back later.",
+      "sources": [
+        "cfr-656-12"
+      ]
+    },
+    {
+      "id": "good_overtime",
+      "title": "Overtime is written in",
+      "level": "good",
+      "all": [
+        "\\bovertime\\b|\\bhours (?:over|beyond|in excess of) (?:40|forty)\\b",
+        "(one[- ]and[- ](?:a|one)[- ]half|(?<![\\d.])1\\.5(?!\\d)|time and (?:a|one)[- ]half)"
+      ],
+      "mark": "(one[- ]and[- ](?:a|one)[- ]half|(?<![\\d.])1\\.5(?!\\d)|time and (?:a|one)[- ]half)",
+      "why": "Good. The overtime rate is stated.",
+      "sources": [
+        "dol-17n"
+      ]
+    }
+  ],
+  "missingTerms": [
+    {
+      "id": "rate",
+      "title": "Your hourly rate",
+      "present": "\\$\\s?\\d+(?:\\.\\d+)?\\s*(?:per|an|/)\\s*hour|hourly rate of|annual salary of",
+      "ask": "What is my base hourly rate, and is it the same during orientation?"
+    },
+    {
+      "id": "hours",
+      "title": "Guaranteed weekly hours",
+      "present": "\\b\\d{2}(?:\\.\\d)?\\s*(?:\\(\\d+\\)\\s*)?(?:paid |guaranteed |regular )?hours (?:per|a|each) week|full[- ]time \\(\\d+",
+      "ask": "How many paid hours a week do you guarantee?"
+    },
+    {
+      "id": "place",
+      "title": "The facility and unit",
+      "present": "\\b(?:at|located at|worksite:?|facility:?)\\s+[A-Z][\\w'’.-]+(?:\\s+[A-Z][\\w'’.-]+)*\\s+(?:Hospital|Medical Center|Health|Nursing Home|Clinic|Rehabilitation|Care Center)",
+      "ask": "At which facility, unit and shift will I work?",
+      "caseSensitive": true
+    },
+    {
+      "id": "good_reason",
+      "title": "A way out if they break the agreement",
+      "present": "\\b(good reason|good cause to resign|material breach by (?:the )?(?:employer|company|agency)|unsafe (?:working|staffing))\\b",
+      "ask": "Please add that I can leave without cost if you break the agreement, change the job or the assignment is unsafe."
+    },
+    {
+      "id": "overtime",
+      "title": "The overtime rate",
+      "present": "\\bovertime\\b",
+      "ask": "What is my rate for hours over 40 in a week?"
+    }
+  ],
+  "saferWording": {
+    "exit_fee": "Nurse may resign with thirty days' written notice and shall not owe any fee for leaving.",
+    "open_ended_damages": "When the job ends, neither party owes the other more than wages already earned.",
+    "confession": "Any disagreement about money will be decided after both parties have been heard.",
+    "loser_pays": "The Agency pays the arbitrator, and each party pays its own lawyer.",
+    "forced_arbitration": "Nurse may choose between arbitration and court, and the Agency pays the arbitrator.",
+    "documents_held": "Nurse will keep all original documents and give the Agency copies.",
+    "immigration_threat": "The Agency will make only the notices that federal law requires, and will send Nurse a copy the same day.",
+    "sponsorship_costs": "The Agency pays every cost of the labor certification and will not ask Nurse to repay it.",
+    "clock_excludes": "Every paid hour counts toward the commitment, and it ends on a calendar date stated here.",
+    "owed_if_fired": "If the Agency ends the job without cause, Nurse is free of the commitment that day.",
+    "no_overtime": "Overtime is paid at one and one-half times the regular rate for hours over 40 in a week.",
+    "pay_secrecy": "Nurse is free to talk about pay and working conditions.",
+    "wage_deduction": "The Agency will pay final wages in full and on time.",
+    "non_compete": "Nurse is free to work anywhere after this job ends.",
+    "moving_terms": "The facility, unit, shift and hourly rate are written in this agreement and change only with Nurse's signed consent.",
+    "no_guaranteed_hours": "The Agency guarantees 36 paid hours per week."
+  },
+  "sources": {
+    "ny-taw": {
+      "publisher": "New York State Department of Labor",
+      "title": "Trapped at Work Act",
+      "url": "https://dol.ny.gov/legal/taw",
+      "checked": "2026-12-24"
+    },
+    "ny-1052": {
+      "publisher": "New York State Senate",
+      "title": "Labor Law section 1052",
+      "url": "https://www.nysenate.gov/legislation/laws/LAB/1052",
+      "checked": "2026-12-24"
+    },
+    "ca-1697": {
+      "publisher": "California Legislature, text on LegiScan",
+      "title": "AB 1697, amending Business and Professions Code 16608 and Labor Code 926",
+      "url": "https://legiscan.com/CA/text/AB1697/2025",
+      "checked": "2026-12-24"
+    },
+    "ct-12": {
+      "publisher": "Connecticut General Assembly",
+      "title": "Public Act 26-12, section 4, employment promissory notes",
+      "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00012-R00HB-05003-PA.PDF",
+      "checked": "2026-12-24"
+    },
+    "ct-122": {
+      "publisher": "Connecticut General Assembly",
+      "title": "Public Act 26-122, section 5, H-1B fee exception",
+      "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00122-R00SB-00307-PA.PDF",
+      "checked": "2026-12-24"
+    },
+    "co-8-2-113": {
+      "publisher": "Colorado Revised Statutes, copy at Public.Law",
+      "title": "C.R.S. 8-2-113, training cost recovery",
+      "url": "https://colorado.public.law/statutes/crs_8-2-113",
+      "checked": "2026-12-24"
+    },
+    "paguirigan-2019": {
+      "publisher": "U.S. District Court, Eastern District of New York",
+      "title": "Paguirigan v. Prompt Nursing Employment Agency, September 24, 2019",
+      "url": "https://cases.justia.com/federal/district-courts/new-york/nyedce/1:2017cv01302/398344/95/0.pdf",
+      "checked": "2026-12-24"
+    },
+    "paguirigan-2020": {
+      "publisher": "U.S. Court of Appeals, Second Circuit",
+      "title": "Paguirigan v. Prompt Nursing Employment Agency, 2020 appeal",
+      "url": "https://caselaw.findlaw.com/court/us-2nd-circuit/2088018.html",
+      "checked": "2026-12-24"
+    },
+    "paguirigan-2022": {
+      "publisher": "U.S. District Court, Eastern District of New York",
+      "title": "Paguirigan settlement approval and partial vacatur, April 7, 2022",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nyed.398344/gov.uscourts.nyed.398344.185.0.pdf",
+      "checked": "2026-12-24"
+    },
+    "nyag-acs": {
+      "publisher": "New York State Attorney General",
+      "title": "$663,668 for foreign-recruited nurses, May 29, 2025",
+      "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-recovers-over-660000-foreign-recruited-nurses-exploited",
+      "checked": "2026-12-24"
+    },
+    "nyag-aod": {
+      "publisher": "New York State Attorney General",
+      "title": "Settlement document, Advanced Care Staffing, 2025",
+      "url": "https://ag.ny.gov/sites/default/files/settlements-agreements/advanced-care-staffing-llc-et-al-assurance-discontinuance-2025.pdf",
+      "checked": "2026-12-24"
+    },
+    "usc-1589": {
+      "publisher": "U.S. Code, Cornell LII",
+      "title": "18 U.S.C. 1589, forced labor",
+      "url": "https://www.law.cornell.edu/uscode/text/18/1589",
+      "checked": "2026-12-24"
+    },
+    "usc-1592": {
+      "publisher": "U.S. Code, Cornell LII",
+      "title": "18 U.S.C. 1592, passports and other documents",
+      "url": "https://www.law.cornell.edu/uscode/text/18/1592",
+      "checked": "2026-12-24"
+    },
+    "cfr-655-731": {
+      "publisher": "Code of Federal Regulations, Cornell LII",
+      "title": "20 CFR 655.731, H-1B wages and early-exit penalties",
+      "url": "https://www.law.cornell.edu/cfr/text/20/655.731",
+      "checked": "2026-12-24"
+    },
+    "dol-62h": {
+      "publisher": "U.S. Department of Labor",
+      "title": "Fact Sheet 62H, H-1B pay deductions",
+      "url": "https://www.dol.gov/agencies/whd/fact-sheets/62h-h1b-pay-deductions",
+      "checked": "2026-12-24"
+    },
+    "cfr-656-12": {
+      "publisher": "Code of Federal Regulations, Cornell LII",
+      "title": "20 CFR 656.12, who pays for labor certification",
+      "url": "https://www.law.cornell.edu/cfr/text/20/656.12",
+      "checked": "2026-12-24"
+    },
+    "dol-656-faq": {
+      "publisher": "U.S. Department of Labor",
+      "title": "FAQ: the payment rule covers Schedule A, which includes nurses",
+      "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/Fraud_Rule_Round2.pdf",
+      "checked": "2026-12-24"
+    },
+    "cfr-531-35": {
+      "publisher": "Code of Federal Regulations, Cornell LII",
+      "title": "29 CFR 531.35, wages free and clear",
+      "url": "https://www.law.cornell.edu/cfr/text/29/531.35",
+      "checked": "2026-12-24"
+    },
+    "dol-17n": {
+      "publisher": "U.S. Department of Labor",
+      "title": "Fact Sheet 17N, nurses and overtime",
+      "url": "https://www.dol.gov/agencies/whd/fact-sheets/17n-overtime-nurses",
+      "checked": "2026-12-24"
+    },
+    "nlrb-wages": {
+      "publisher": "National Labor Relations Board",
+      "title": "Your right to discuss wages",
+      "url": "https://www.nlrb.gov/about-nlrb/rights-we-protect/your-rights/your-rights-to-discuss-wages",
+      "checked": "2026-12-24"
+    },
+    "nlrb-covered": {
+      "publisher": "National Labor Relations Board",
+      "title": "Are you covered?",
+      "url": "https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/employees/are-you-covered",
+      "checked": "2026-12-24"
+    },
+    "cfpb-debt": {
+      "publisher": "Consumer Financial Protection Bureau",
+      "title": "Risks posed by employer-driven debt, July 2023",
+      "url": "https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-consumer-risks-posed-by-employer-driven-debt/full-report/",
+      "checked": "2026-12-24"
+    },
+    "hotline": {
+      "publisher": "National Human Trafficking Hotline",
+      "title": "Contact page",
+      "url": "https://humantraffickinghotline.org/en/contact",
+      "checked": "2026-12-24"
+    },
+    "whd": {
+      "publisher": "U.S. Department of Labor",
+      "title": "Wage and Hour Division contact page",
+      "url": "https://www.dol.gov/agencies/whd/contact",
+      "checked": "2026-12-24"
+    },
+    "nydol-labor": {
+      "publisher": "New York State Department of Labor",
+      "title": "Division of Labor Standards contact page",
+      "url": "https://dol.ny.gov/location/contact-division-labor-standards",
+      "checked": "2026-12-24"
+    },
+    "lsc": {
+      "publisher": "Legal Services Corporation",
+      "title": "Find legal aid",
+      "url": "https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help",
+      "checked": "2026-12-24"
+    },
+    "nclex-faq": {
+      "publisher": "NCSBN",
+      "title": "NCLEX frequently asked questions",
+      "url": "https://www.nclex.com/faqs.page",
+      "checked": "2026-12-24"
+    },
+    "nclex-fees": {
+      "publisher": "NCSBN",
+      "title": "NCLEX fees and payment",
+      "url": "https://www.nclex.com/fees-payment.page",
+      "checked": "2026-12-24"
+    },
+    "nclex-fee-change": {
+      "publisher": "NCSBN",
+      "title": "NCLEX fee changes from February 1, 2027",
+      "url": "https://www.ncsbn.org/news/nclex-fee-changes-feb1",
+      "checked": "2026-12-24"
+    },
+    "nclex-bulletin": {
+      "publisher": "NCSBN",
+      "title": "NCLEX candidate bulletin, April 2026",
+      "url": "https://www.ncsbn.org/public-files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf",
+      "checked": "2026-12-24"
+    },
+    "nclex-centers": {
+      "publisher": "NCSBN",
+      "title": "International test centers, July 2026",
+      "url": "https://www.nclex.com/files/July_2026_Quarterly_International_Test_Centers_Information.pdf",
+      "checked": "2026-12-24"
+    },
+    "nclex-plan": {
+      "publisher": "NCSBN",
+      "title": "NCLEX test plans",
+      "url": "https://www.nclex.com/test-plans.page",
+      "checked": "2026-12-24"
+    },
+    "nursys": {
+      "publisher": "NCSBN",
+      "title": "License verification with Nursys",
+      "url": "https://www.ncsbn.org/nursing-regulation/licensure/license-verification.page",
+      "checked": "2026-12-24"
+    },
+    "tm-visascreen": {
+      "publisher": "TruMerit, formerly CGFNS International",
+      "title": "VisaScreen",
+      "url": "https://www.trumerit.org/services/certification/visascreen-visa-credentials-assessment/",
+      "checked": "2026-12-24"
+    },
+    "tm-fees": {
+      "publisher": "TruMerit, formerly CGFNS International",
+      "title": "Fee schedule",
+      "url": "https://www.trumerit.org/support/fee-schedule/",
+      "checked": "2026-12-24"
+    },
+    "tm-faq": {
+      "publisher": "TruMerit, formerly CGFNS International",
+      "title": "Frequently asked questions",
+      "url": "https://www.trumerit.org/faq/",
+      "checked": "2026-12-24"
+    },
+    "tm-docs": {
+      "publisher": "TruMerit, formerly CGFNS International",
+      "title": "How to submit documents",
+      "url": "https://www.trumerit.org/faq/how-to-submit-documents/",
+      "checked": "2026-12-24"
+    },
+    "tm-cvs": {
+      "publisher": "TruMerit, formerly CGFNS International",
+      "title": "Credential verification for New York State",
+      "url": "https://www.trumerit.org/services/authentication-and-verification/credential-verification-service-for-new-york-state/",
+      "checked": "2026-12-24"
+    },
+    "tm-ces": {
+      "publisher": "TruMerit, formerly CGFNS International",
+      "title": "CES professional report",
+      "url": "https://www.trumerit.org/services/credentials-evaluation/credentials-evaluation-service-professional-report/",
+      "checked": "2026-12-24"
+    },
+    "cfr-212-15": {
+      "publisher": "Code of Federal Regulations, eCFR",
+      "title": "8 CFR 212.15, health care worker certificates",
+      "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-212/section-212.15",
+      "checked": "2026-12-24"
+    },
+    "hrsa-english": {
+      "publisher": "Health Resources and Services Administration",
+      "title": "English requirements for foreign healthcare workers",
+      "url": "https://www.hrsa.gov/office-global-health/foreign-healthcare-worker-requirements",
+      "checked": "2026-12-24"
+    },
+    "ny-rn": {
+      "publisher": "New York State Education Department",
+      "title": "Registered nurse license, pathway 5",
+      "url": "https://www.op.nysed.gov/professions/registered-professional-nursing/license-requirements/pathway-5",
+      "checked": "2026-12-24"
+    },
+    "ny-rn-faq": {
+      "publisher": "New York State Education Department",
+      "title": "Registered nurse questions",
+      "url": "https://www.op.nysed.gov/professions/registered-professional-nursing/frequently-asked-questions",
+      "checked": "2026-12-24"
+    },
+    "ca-rn": {
+      "publisher": "California Board of Registered Nursing",
+      "title": "RN exam application",
+      "url": "https://www.rn.ca.gov/pdfs/applicants/exam-app.pdf",
+      "checked": "2026-12-24"
+    },
+    "ca-rn-faq": {
+      "publisher": "California Board of Registered Nursing",
+      "title": "Licensing questions",
+      "url": "https://www.rn.ca.gov/applicants/lic-faqs.shtml",
+      "checked": "2026-12-24"
+    },
+    "tx-rn": {
+      "publisher": "Texas Board of Nursing",
+      "title": "License by examination",
+      "url": "https://www.bon.texas.gov/licensure_examination.asp.html",
+      "checked": "2026-12-24"
+    },
+    "tx-english": {
+      "publisher": "Texas Board of Nursing",
+      "title": "Approved English exams",
+      "url": "https://www.bon.texas.gov/approved-english-proficiency-exams.asp.html",
+      "checked": "2026-12-24"
+    },
+    "tx-ces": {
+      "publisher": "Texas Board of Nursing",
+      "title": "Credential evaluation services",
+      "url": "https://www.bon.texas.gov/bon-ces.asp.html",
+      "checked": "2026-12-24"
+    },
+    "tx-fees": {
+      "publisher": "Texas Board of Nursing",
+      "title": "Fees",
+      "url": "https://www.bon.texas.gov/forms_fees.asp.html",
+      "checked": "2026-12-24"
+    },
+    "tx-ssn": {
+      "publisher": "Texas Board of Nursing",
+      "title": "Fingerprints without a Social Security number",
+      "url": "https://www.bon.texas.gov/pdfs/forms_pdfs/applications_pdfs/CBCFPNOSSN.pdf",
+      "checked": "2026-12-24"
+    },
+    "fl-rn": {
+      "publisher": "Florida Board of Nursing",
+      "title": "RN and LPN license",
+      "url": "https://floridasnursing.gov/nurse-rn-lpn/",
+      "checked": "2026-12-24"
+    },
+    "fl-app": {
+      "publisher": "Florida Board of Nursing",
+      "title": "Exam application, June 2026",
+      "url": "https://floridasnursing.gov/applications/nursing-examination-app.pdf",
+      "checked": "2026-12-24"
+    },
+    "fl-edu": {
+      "publisher": "Florida Board of Nursing",
+      "title": "Nurses educated outside the U.S.",
+      "url": "https://floridasnursing.gov/forms/licensure-info-edu-outside-us.pdf",
+      "checked": "2026-12-24"
+    },
+    "il-cts": {
+      "publisher": "Continental Testing Services for Illinois",
+      "title": "Requirements for internationally educated nurses, May 2025",
+      "url": "https://www.continentaltesting.net/downloads/Internationally%20educated%20nurse%20requirements%20May%2013%202025.pdf?v=1",
+      "checked": "2026-12-24"
+    },
+    "il-fee": {
+      "publisher": "Continental Testing Services for Illinois",
+      "title": "Nursing exam applications",
+      "url": "https://www.continentaltesting.net/Profession/Index/10",
+      "checked": "2026-12-24"
+    },
+    "il-app": {
+      "publisher": "Illinois Department of Financial and Professional Regulation",
+      "title": "RN exam application",
+      "url": "https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/renewals/apply/forms/RN-EX.pdf",
+      "checked": "2026-12-24"
+    },
+    "cfr-656-5": {
+      "publisher": "Code of Federal Regulations, eCFR",
+      "title": "20 CFR part 656 subpart B, Schedule A",
+      "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-B",
+      "checked": "2026-12-24"
+    },
+    "cfr-656-15": {
+      "publisher": "Code of Federal Regulations, eCFR",
+      "title": "20 CFR 656.15, applying under Schedule A",
+      "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-C/section-656.15",
+      "checked": "2026-12-24"
+    },
+    "visa-bulletin": {
+      "publisher": "U.S. Department of State",
+      "title": "Visa Bulletin for January 2027",
+      "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html",
+      "checked": "2026-12-24"
+    },
+    "tn": {
+      "publisher": "U.S. Department of State",
+      "title": "TN visas for citizens of Canada and Mexico",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/employment/visas-canadian-mexican-usmca-professional-workers.html",
+      "checked": "2026-12-24"
+    },
+    "proc-10998": {
+      "publisher": "U.S. Department of State",
+      "title": "Suspension of visas for some countries, from January 1, 2026",
+      "url": "https://travel.state.gov/content/travel/en/News/visas-news/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html",
+      "checked": "2026-12-24"
+    },
+    "iv-pause": {
+      "publisher": "U.S. Department of State",
+      "title": "75-country immigrant visa pause no longer in effect",
+      "url": "https://travel.state.gov/en/newsroom/visas/2026/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html",
+      "checked": "2026-12-24"
+    },
+    "h1b-proc": {
+      "publisher": "Federal Register",
+      "title": "Proclamation on some new H-1B petitions, September 2026",
+      "url": "https://www.federalregister.gov/documents/2026/09/23/2026-19554/restriction-on-entry-of-certain-nonimmigrant-workers",
+      "checked": "2026-12-24"
+    },
+    "h1b-courts": {
+      "publisher": "National Law Review, not an official source",
+      "title": "Where the H-1B payment stands, December 17, 2026",
+      "url": "https://natlawreview.com/article/dead-or-alive-where-h-1b-payment-and-proposed-h-1b-and-opt-fees-stand",
+      "checked": "2026-12-24"
+    },
+    "ftc-immigration": {
+      "publisher": "Federal Trade Commission",
+      "title": "Spotting immigration scams",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2024/12/detect-immigration-scams-start-social-media",
+      "checked": "2026-12-24"
+    },
+    "wdoms": {
+      "publisher": "World Directory of Medical Schools",
+      "title": "School search",
+      "url": "https://www.wdoms.org/",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-cert": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "ECFMG Certification",
+      "url": "https://www.ecfmg.org/certification/",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-req": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "Requirements for certification",
+      "url": "https://www.ecfmg.org/ib/certification-requirements.html",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-account": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "Opening a MyIntealth account",
+      "url": "https://www.ecfmg.org/online-services/account-establishment.html",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-fees": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "Fees",
+      "url": "https://www.ecfmg.org/fees/",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-fsmb": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "FSMB now manages USMLE services for IMGs",
+      "url": "https://www.ecfmg.org/news/2026/01/12/phase-one-of-usmle-service-transition-is-complete-all-usmle-step-exam-services-for-imgs-now-managed-by-fsmb/",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-epic": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "Primary source verification and EPIC",
+      "url": "https://www.ecfmg.org/psv/",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-name": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "Your name",
+      "url": "https://www.ecfmg.org/ib/name.html",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-diploma": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "Final medical diploma",
+      "url": "https://www.ecfmg.org/ib/diploma.html",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-verify": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "Verification of credentials",
+      "url": "https://www.ecfmg.org/ib/credentials-verification.html",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-translate": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "English translations",
+      "url": "https://www.ecfmg.org/resources/english-translations.html",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-seven": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "Seven-year limit",
+      "url": "https://www.ecfmg.org/ib/time-limit-complete-exams.html",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-pathways": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "Pathways for the 2027 Match",
+      "url": "https://www.ecfmg.org/certification-pathways/",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-oet": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "OET Medicine",
+      "url": "https://www.ecfmg.org/certification-pathways/oet.html",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-eras": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "ERAS documents",
+      "url": "https://www.ecfmg.org/eras/applicants-documents-index.html",
+      "checked": "2026-12-24"
+    },
+    "ecfmg-j1": {
+      "publisher": "ECFMG, a division of Intealth",
+      "title": "J-1 sponsorship checklist",
+      "url": "https://www.ecfmg.org/evsp/initial-accredited.pdf",
+      "checked": "2026-12-24"
+    },
+    "usmle-fees": {
+      "publisher": "Federation of State Medical Boards",
+      "title": "USMLE application fees, 2026 and 2027",
+      "url": "https://www.fsmb.org/usmle/usmle-application-fees",
+      "checked": "2026-12-24"
+    },
+    "usmle-region": {
+      "publisher": "USMLE",
+      "title": "How to apply, region fees",
+      "url": "https://www.usmle.org/apply-exams",
+      "checked": "2026-12-24"
+    },
+    "usmle-start": {
+      "publisher": "Federation of State Medical Boards",
+      "title": "Getting started with USMLE",
+      "url": "https://www.fsmb.org/usmle/getting-started-with-usmle/",
+      "checked": "2026-12-24"
+    },
+    "usmle-scores": {
+      "publisher": "USMLE",
+      "title": "Results and scoring",
+      "url": "https://www.usmle.org/scores-transcripts/examination-results-and-scoring",
+      "checked": "2026-12-24"
+    },
+    "usmle-questions": {
+      "publisher": "USMLE",
+      "title": "Common questions",
+      "url": "https://www.usmle.org/common-questions",
+      "checked": "2026-12-24"
+    },
+    "usmle-bulletin": {
+      "publisher": "USMLE",
+      "title": "2027 Bulletin of Information",
+      "url": "https://www.usmle.org/sites/default/files/2026-08/2027Bulletin.pdf",
+      "checked": "2026-12-24"
+    },
+    "eras-dates": {
+      "publisher": "Association of American Medical Colleges",
+      "title": "ERAS 2027 timeline for IMGs",
+      "url": "https://students-residents.aamc.org/eras-tools-and-worksheets-residency-applicants/2027-eras-residency-timeline-international-medical-graduates-img",
+      "checked": "2026-12-24"
+    },
+    "eras-fees": {
+      "publisher": "Association of American Medical Colleges",
+      "title": "ERAS fees",
+      "url": "https://students-residents.aamc.org/applying-residencies-eras/fees-eras-residency-applications",
+      "checked": "2026-12-24"
+    },
+    "nrmp-dates": {
+      "publisher": "National Resident Matching Program",
+      "title": "2027 Main Residency Match calendar",
+      "url": "https://www.nrmp.org/match-calendars/main-residency-applicants/",
+      "checked": "2026-12-24"
+    },
+    "nrmp-fees": {
+      "publisher": "National Resident Matching Program",
+      "title": "Match fees",
+      "url": "https://www.nrmp.org/intro-to-the-match/match-fees/",
+      "checked": "2026-12-24"
+    },
+    "nrmp-2026": {
+      "publisher": "National Resident Matching Program",
+      "title": "Results and Data, 2026 Main Residency Match",
+      "url": "https://www.nrmp.org/wp-content/uploads/2026/05/Main_Match_Results_and_Data-2026.pdf",
+      "checked": "2026-12-24"
+    },
+    "cfr-62-27": {
+      "publisher": "Code of Federal Regulations, eCFR",
+      "title": "22 CFR 62.27, J-1 physicians",
+      "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-G/part-62/subpart-B/section-62.27",
+      "checked": "2026-12-24"
+    },
+    "j1-waiver": {
+      "publisher": "U.S. Department of State",
+      "title": "Two-year rule and waivers",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/study/exchange/waiver-of-the-exchange-visitor/eligibility.html",
+      "checked": "2026-12-24"
+    },
+    "uscis-afm": {
+      "publisher": "U.S. Citizenship and Immigration Services",
+      "title": "Field manual chapter 31, physicians on H-1B",
+      "url": "https://www.uscis.gov/sites/default/files/document/policy-manual-afm/afm31-external.pdf",
+      "checked": "2026-12-24",
+      "note": "An older manual that USCIS says it is replacing."
+    },
+    "ny-md": {
+      "publisher": "New York State Education Department",
+      "title": "New York physician license",
+      "url": "https://www.op.nysed.gov/professions/physicians/license-requirements",
+      "checked": "2026-12-24"
+    },
+    "ca-md": {
+      "publisher": "Medical Board of California",
+      "title": "California physician license",
+      "url": "https://www.mbc.ca.gov/Download/Forms/ps-information.pdf",
+      "checked": "2026-12-24"
+    },
+    "tx-md": {
+      "publisher": "Texas Medical Board",
+      "title": "Provisional license for foreign physicians",
+      "url": "https://www.tmb.texas.gov/apply-renew/physician/physician-apply/foreign-physician-provisional",
+      "checked": "2026-12-24"
+    },
+    "fl-md": {
+      "publisher": "Florida Senate",
+      "title": "Florida Statutes 458.311",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/458.311",
+      "checked": "2026-12-24"
+    },
+    "acgme": {
+      "publisher": "Accreditation Council for Graduate Medical Education",
+      "title": "Accredited programs",
+      "url": "https://www.acgme.org/our-sites/",
+      "checked": "2026-12-24"
+    }
+  }
+}

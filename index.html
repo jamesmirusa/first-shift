@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; worker-src 'self' blob:; frame-src 'self' https:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>First Shift: check a U.S. nursing contract before you sign</title>
+<meta name="description" content="Paste a U.S. nursing job contract and see the terms that can trap you, with the law behind each one. Then follow the official path to a nursing or medical license.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="agent-manifest" href="agent-manifest.json">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/app.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#check">Skip to the contract check</a>
+<header class="top">
+  <a class="brand" href="#top" id="top">First Shift</a>
+  <nav aria-label="Main">
+    <a href="#check">Contract check</a>
+    <a href="#states">State laws</a>
+    <a href="#path">License path</a>
+    <a href="#assistant">Ask the agents</a>
+    <a href="#help">Get help</a>
+  </nav>
+</header>
+
+<main>
+<section class="film" id="film" aria-labelledby="hero-title">
+  <div class="stage">
+    <canvas aria-hidden="true"></canvas>
+    <svg class="tracked" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="shade" aria-hidden="true"></div>
+    <div class="chapter opening" data-in="0" data-out="0.13">
+      <h1 id="hero-title">Check your U.S. nursing contract before you sign it</h1>
+      <p class="lead">For nurses recruited from other countries. See the terms that can trap you, what the law says in your state, and what leaving would cost.</p>
+      <div class="hero-actions">
+        <button type="button" class="primary" id="open-input">Check my contract</button>
+        <button type="button" class="ghost" id="play-story">Play the one-minute tour</button>
+      </div>
+      <p class="hero-note">It works without an AI key. The check runs in this tab, and your contract is not uploaded.</p>
+    </div>
+    <div class="chapter reading" data-in="0.4" data-out="0.6">
+      <h2>The same page, read by the law of your state</h2>
+      <p id="film-verdict" role="status"></p>
+      <div class="film-states" role="group" aria-label="State where you will work">
+        <button type="button" data-film-state="NY">New York</button><button type="button" data-film-state="CA">California</button><button type="button" data-film-state="TX">Texas</button>
+      </div>
+    </div>
+    <div class="chapter corridor" data-in="0.68" data-out="0.86">
+      <h2>One day can change the answer</h2>
+      <p>California's ban on exit charges covers contracts made from January 1, 2027. Sign on December 31, and it does not cover you.</p>
+    </div>
+    <div class="chapter morning" data-in="0.94" data-out="1">
+      <h2>Walk into your first shift knowing what you signed</h2>
+      <div class="hero-actions"><a class="button primary" href="#check">See the marked contract</a><a class="button ghost" href="#path">Find the license path</a></div>
+    </div>
+    <p class="shift-clock" aria-hidden="true"><span id="shift-clock">3:12 AM</span></p>
+    <div class="film-rail" aria-hidden="true"><i></i></div>
+  </div>
+</section>
+
+<section class="intake" id="intake" hidden aria-labelledby="intake-title">
+  <h2 id="intake-title">Your contract</h2>
+  <label for="contract-text">Paste the full text</label>
+  <textarea id="contract-text" rows="10" spellcheck="false" placeholder="Paste every page, including the attachments"></textarea>
+  <div class="row">
+    <label class="file">Open a PDF or text file <input type="file" id="contract-file" accept=".pdf,.txt,application/pdf,text/plain"></label>
+    <button type="button" class="primary" id="run-check">Check this contract</button>
+    <button type="button" id="cancel-input">Close</button>
+  </div>
+  <p id="intake-message" role="status"></p>
+</section>
+
+<section class="deck" id="states" aria-labelledby="states-title">
+  <div class="deck-head">
+    <div>
+      <h2 id="states-title">Your contract in seven states</h2>
+      <p>Drag the signing date. Each row answers one question: is there a law against the exit charge in this contract?</p>
+    </div>
+    <form class="facts" id="facts" aria-label="Your situation">
+      <label>State where you will work <select name="state" id="f-state"></select></label>
+      <label>Signing date <input type="date" name="signDate" id="f-date" required></label>
+      <label>Visa <select name="visa" id="f-visa"></select></label>
+      <label>Hired as <select name="work" id="f-work"></select></label>
+      <label>Employer <select name="employer" id="f-employer"><option value="private">Private</option><option value="public">Government or public hospital</option></select></label>
+    </form>
+  </div>
+  <div class="timeline" id="timeline"></div>
+  <ul class="answers" aria-label="Colors">
+    <li class="a-against">A law is against it</li><li class="a-limits">Allowed with limits</li><li class="a-outside">The law starts later</li><li class="a-unchecked">We have not checked this state</li><li class="a-none">No exit charge found</li>
+  </ul>
+</section>
+
+<section class="check" id="check" aria-labelledby="check-title">
+  <div class="check-head">
+    <div>
+      <h2 id="check-title">The contract, marked up</h2>
+      <p id="contract-origin"></p>
+    </div>
+    <div class="check-tools">
+      <ul class="bands" id="counts" aria-label="What we found"></ul>
+      <div class="tabs" role="group" aria-label="Version"><button type="button" id="as-written" aria-pressed="true">As written</button><button type="button" id="as-changed" aria-pressed="false">With safer wording</button></div>
+      <label class="toggle"><input type="checkbox" id="only-marked"> Marked clauses only</label>
+      <button type="button" id="listen" hidden>Listen to the main risks</button>
+      <button type="button" id="erase">Erase this contract</button>
+    </div>
+  </div>
+  <div class="outcome" id="outcome" role="status" hidden></div>
+  <div class="sheet" id="sheet"></div>
+  <div class="missing" id="missing"></div>
+</section>
+
+<section class="leaving" aria-labelledby="leaving-title">
+  <h2 id="leaving-title">What leaving would cost you</h2>
+  <div id="exit"></div>
+  <div class="offers">
+    <div class="offers-text"><h3>Two offers?</h3><p>Keep this one as offer A, then check the other. Both lines appear in the same chart.</p></div>
+    <div class="row"><button type="button" class="ghost" id="keep-offer">Keep as offer A</button><button type="button" class="ghost" id="second-example">Try a second example</button><button type="button" class="ghost" id="drop-offer" hidden>Forget offer A</button></div>
+    <div id="offers-table"></div>
+  </div>
+</section>
+
+<section class="letter" id="letter" aria-labelledby="letter-title">
+  <div>
+    <h2 id="letter-title">Questions to send before you sign</h2>
+    <p>Written from the notes above. Edit it, copy it and send it yourself. Keep the answers in writing.</p>
+    <label class="toggle"><input type="checkbox" id="letter-wording"> Add the safer wording I want</label>
+    <button type="button" class="primary" id="copy-letter">Copy the letter</button>
+    <p id="letter-message" role="status"></p>
+  </div>
+  <textarea id="letter-text" rows="16" aria-label="Letter to the recruiter"></textarea>
+</section>
+
+<section class="path" id="path" aria-labelledby="path-title">
+  <div class="sunrise" aria-hidden="true"></div>
+  <h2 id="path-title">The official path to a U.S. license</h2>
+  <p class="lead">Every step links to the page of the board, exam body or government office behind it. We last read them on December 24, 2026.</p>
+  <div class="path-pick">
+    <div class="tabs" role="group" aria-label="Profession">
+      <button type="button" data-path="nurse" aria-pressed="true">I am a nurse</button>
+      <button type="button" data-path="doctor" aria-pressed="false">I am a doctor</button>
+    </div>
+    <label id="path-state-label">License in <select id="path-state"></select></label>
+  </div>
+  <div class="path-body">
+    <ol class="steps" id="steps"></ol>
+    <aside class="path-side">
+      <section aria-labelledby="docs-title">
+        <h3 id="docs-title">Documents</h3>
+        <p id="docs-progress"></p>
+        <ul class="docs" id="docs"></ul>
+      </section>
+      <section aria-labelledby="cost-title">
+        <h3 id="cost-title">Official fees</h3>
+        <label class="toggle"><input type="checkbox" id="abroad" checked> I will take the exams outside the U.S.</label>
+        <div id="costs"></div>
+      </section>
+      <section aria-labelledby="dates-title">
+        <h3 id="dates-title">Dates to keep</h3>
+        <ul class="dates" id="dates"></ul>
+        <button type="button" id="save-dates">Add these dates to my calendar</button>
+      </section>
+      <section aria-labelledby="changes-title">
+        <h3 id="changes-title">What changed lately</h3>
+        <div id="changes"></div>
+      </section>
+    </aside>
+  </div>
+</section>
+
+<section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+  <div class="assistant-intro">
+    <div>
+      <h2 id="assistant-heading">Ask the agents</h2>
+      <p>Four agents work from this page. One talks with you, one reads the contract, one knows the license path and one writes to the recruiter. They answer in your language.</p>
+      <p class="assistant-note">The chat needs your own AI key. Your messages, and the notes and clauses the agents open, go to the AI provider you choose. Names, emails, phone numbers and ID numbers we can recognize are hidden first.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+    </div>
+    <details class="ai-view"><summary>See what the AI can read from your contract</summary><pre id="ai-view" tabindex="0"></pre></details>
+  </div>
+  <div id="agent-app">
+    <div data-ns-slot="header"></div>
+    <div class="assistant-panels">
+      <div data-ns-slot="chat"></div>
+      <div data-ns-slot="agents"></div>
+    </div>
+    <div data-ns-slot="settings"></div>
+  </div>
+</section>
+
+<section class="help" id="help" aria-labelledby="help-title">
+  <h2 id="help-title">Talk to a person</h2>
+  <p>If someone is holding your documents, threatening you or stopping you from leaving, call now. If you are in danger, call 911.</p>
+  <dl id="help-list">
+    <div><dt>National Human Trafficking Hotline</dt><dd><a href="tel:+18883737888">1-888-373-7888</a>, or text 233733. Day and night, in more than 200 languages. <a href="https://humantraffickinghotline.org/en/contact">Contact page</a></dd></div>
+    <div><dt>U.S. Department of Labor, Wage and Hour Division</dt><dd><a href="tel:+18664879243">1-866-487-9243</a>. Unpaid wages, overtime and deductions. <a href="https://www.dol.gov/agencies/whd/contact">Contact page</a></dd></div>
+    <div><dt>New York State, Division of Labor Standards</dt><dd><a href="tel:+18884697365">1-888-469-7365</a>. Exit charges under the Trapped at Work Act. <a href="https://dol.ny.gov/location/contact-division-labor-standards">Contact page</a></dd></div>
+    <div><dt>Free or low-cost lawyers</dt><dd><a href="https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help">Legal aid finder</a> of the Legal Services Corporation. Each office has its own rules on who it can help.</dd></div>
+  </dl>
+</section>
+
+<section class="limits" aria-labelledby="limits-title">
+  <h2 id="limits-title">What this check cannot do</h2>
+  <ul>
+    <li>It is not legal advice. A lawyer reads the whole deal, and this page matches known patterns.</li>
+    <li>It can miss a harmful term that is worded in an unusual way. No mark on a clause does not mean it is safe.</li>
+    <li>We checked laws on exit charges in New York, California and Connecticut, one Colorado rule on training costs, and federal rules. Other states may have their own.</li>
+    <li>It reads English text. A scanned PDF has no text to read.</li>
+    <li>Laws and fees change. Each note links to its source, so check the date there.</li>
+  </ul>
+  <p>Other agent sites can use the same rules: <a href="open-data/contract-rules.json">contract rules</a>, <a href="open-data/license-paths.json">license paths</a> and <a href="agent-manifest.json">agent manifest</a>.</p>
+</section>
+</main>
+<div class="subtitles" id="subtitles" hidden><p role="status"></p><button type="button">Stop the tour</button></div>
+<footer><p>First Shift is an independent open-source project. It is not connected to any employer, agency, exam body or government office. The example contract is made up.</p></footer>
+<noscript><p class="noscript">This page needs JavaScript, because the check runs in your browser.</p></noscript>
+</body>
+</html>

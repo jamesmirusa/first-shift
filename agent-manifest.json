@@ -1,0 +1,91 @@
+{
+  "brand": "First Shift",
+  "networks": [
+    {
+      "name": "first_shift",
+      "front_man": "front_desk",
+      "hocon": "./first_shift.network.json",
+      "description": "Checks a U.S. nursing job contract for terms that can trap you, and explains the official license path for nurses and doctors trained abroad.",
+      "tags": [
+        "nursing",
+        "contracts",
+        "licensing",
+        "workers-rights"
+      ],
+      "sample_queries": [
+        "What are the worst terms in this contract?",
+        "I will work in California. What changes if I sign in January 2027?",
+        "What would it cost me to leave after 14 months?",
+        "Write a letter with my questions to the recruiter.",
+        "I am a doctor from abroad. What do I need for the USMLE, in order?",
+        "Is this contract safe to sign?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "first_shift",
+    "front_man": "front_desk",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#2f5d9b"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "first_shift",
+        "front_man": "front_desk",
+        "aliases": [
+          "first_shift",
+          "front_desk"
+        ],
+        "url": "first_shift"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_contract_report",
+      "set_situation",
+      "flag_clause",
+      "focus_clause",
+      "compare_states",
+      "show_safer_wording",
+      "write_letter",
+      "erase_contract",
+      "show_path",
+      "set_document_ready",
+      "check_contract_clause",
+      "get_license_path"
+    ]
+  }
+}

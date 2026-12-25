@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "first_shift",
+      "front_man": "front_desk",
+      "aliases": [
+        "first_shift",
+        "front_desk"
+      ],
+      "url": "first_shift"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,2718 @@
+{
+  "name": "U.S. license paths for nurses and doctors trained abroad",
+  "version": "1.0.0",
+  "sourcesLastRead": "2026-12-24",
+  "license": "Apache-2.0",
+  "nurse": {
+    "NY": {
+      "path": "nurse",
+      "state": "NY",
+      "stateName": "New York",
+      "steps": [
+        {
+          "id": "n-state",
+          "title": "Choose the state first",
+          "need": "required",
+          "text": "Each state board sets its own rules for the exam and the license. You are looking at New York.",
+          "detail": [
+            [
+              "Education check",
+              "TruMerit verifies your nursing education for the state, or your school sends Form 2F and the transcript directly. Foreign licenses go on Form 3F."
+            ],
+            [
+              "English",
+              "The state's page names no general English test for the license. The visa certificate has its own English rule."
+            ],
+            [
+              "Social Security number",
+              "Not required. If you have a Social Security number you must give it."
+            ],
+            [
+              "Also asked",
+              "State-approved courses in infection control and in child abuse identification and reporting."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "ny-rn",
+              "publisher": "New York State Education Department",
+              "title": "Registered nurse license, pathway 5",
+              "url": "https://www.op.nysed.gov/professions/registered-professional-nursing/license-requirements/pathway-5",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "ny-rn-faq",
+              "publisher": "New York State Education Department",
+              "title": "Registered nurse questions",
+              "url": "https://www.op.nysed.gov/professions/registered-professional-nursing/frequently-asked-questions",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-cvs",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "Credential verification for New York State",
+              "url": "https://www.trumerit.org/services/authentication-and-verification/credential-verification-service-for-new-york-state/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-faq",
+              "publisher": "NCSBN",
+              "title": "NCLEX frequently asked questions",
+              "url": "https://www.nclex.com/faqs.page",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-apply",
+          "title": "Apply to New York",
+          "need": "required",
+          "text": "Send the application and have your school and every licensing authority send your records directly. Records you carry yourself are usually not accepted.",
+          "detail": [
+            [
+              "State fee",
+              "$143. License and first registration."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "ny-rn",
+              "publisher": "New York State Education Department",
+              "title": "Registered nurse license, pathway 5",
+              "url": "https://www.op.nysed.gov/professions/registered-professional-nursing/license-requirements/pathway-5",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "ny-rn-faq",
+              "publisher": "New York State Education Department",
+              "title": "Registered nurse questions",
+              "url": "https://www.op.nysed.gov/professions/registered-professional-nursing/frequently-asked-questions",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-cvs",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "Credential verification for New York State",
+              "url": "https://www.trumerit.org/services/authentication-and-verification/credential-verification-service-for-new-york-state/",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-register",
+          "title": "Register for the NCLEX-RN",
+          "need": "required",
+          "text": "The U.S. registration fee is $200 if you register before February 1, 2027, and $350 from that day. The registration day decides, not the exam day.",
+          "detail": [
+            [
+              "Taking it abroad",
+              "Adds a $150 international scheduling fee, plus VAT in some countries. Test centers include India, the Philippines, the UK, Mexico and Türkiye."
+            ],
+            [
+              "To book a seat",
+              "You need the Authorization to Test email, which follows the board's approval."
+            ],
+            [
+              "If you do not pass",
+              "At least 45 days between attempts. Some states are stricter."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "nclex-fees",
+              "publisher": "NCSBN",
+              "title": "NCLEX fees and payment",
+              "url": "https://www.nclex.com/fees-payment.page",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-fee-change",
+              "publisher": "NCSBN",
+              "title": "NCLEX fee changes from February 1, 2027",
+              "url": "https://www.ncsbn.org/news/nclex-fee-changes-feb1",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-faq",
+              "publisher": "NCSBN",
+              "title": "NCLEX frequently asked questions",
+              "url": "https://www.nclex.com/faqs.page",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-bulletin",
+              "publisher": "NCSBN",
+              "title": "NCLEX candidate bulletin, April 2026",
+              "url": "https://www.ncsbn.org/public-files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-centers",
+              "publisher": "NCSBN",
+              "title": "International test centers, July 2026",
+              "url": "https://www.nclex.com/files/July_2026_Quarterly_International_Test_Centers_Information.pdf",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-exam",
+          "title": "Take the exam and get the license",
+          "need": "required",
+          "text": "Bring your passport. First and last name must match your registration. The current test plan runs from April 1, 2026 to March 31, 2029.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "nclex-bulletin",
+              "publisher": "NCSBN",
+              "title": "NCLEX candidate bulletin, April 2026",
+              "url": "https://www.ncsbn.org/public-files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-plan",
+              "publisher": "NCSBN",
+              "title": "NCLEX test plans",
+              "url": "https://www.nclex.com/test-plans.page",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-offer",
+          "title": "Check the job contract before you sign",
+          "need": "usual",
+          "text": "Run the offer through the contract check on this page. A long commitment with a large exit charge is easier to refuse now than later.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "nyag-acs",
+              "publisher": "New York State Attorney General",
+              "title": "$663,668 for foreign-recruited nurses, May 29, 2025",
+              "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-recovers-over-660000-foreign-recruited-nurses-exploited",
+              "checked": "2026-12-24"
+            }
+          ],
+          "link": "#check"
+        },
+        {
+          "id": "n-petition",
+          "title": "The employer files the immigrant petition",
+          "need": "required",
+          "text": "Nursing is on the government's shortage list, called Schedule A, so the employer files Form I-140 without the usual test of the job market. You need one of three: a CGFNS certificate, a full license in the state where you will work, or an NCLEX-RN pass.",
+          "detail": [
+            [
+              "Who pays for the labor certification",
+              "The employer. It may not ask you for that money."
+            ],
+            [
+              "The wait",
+              "The January 2027 Visa Bulletin could finish cases started before August 15, 2024 for most countries, November 15, 2023 for the Philippines and May 22, 2014 for India. These dates move, and can move back."
+            ],
+            [
+              "H-1B",
+              "Not the usual route for general nursing jobs. Canadian and Mexican citizens may have the TN route."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "cfr-656-5",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "20 CFR part 656 subpart B, Schedule A",
+              "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-B",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "cfr-656-15",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "20 CFR 656.15, applying under Schedule A",
+              "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-C/section-656.15",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "dol-656-faq",
+              "publisher": "U.S. Department of Labor",
+              "title": "FAQ: the payment rule covers Schedule A, which includes nurses",
+              "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/Fraud_Rule_Round2.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "visa-bulletin",
+              "publisher": "U.S. Department of State",
+              "title": "Visa Bulletin for January 2027",
+              "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tn",
+              "publisher": "U.S. Department of State",
+              "title": "TN visas for citizens of Canada and Mexico",
+              "url": "https://travel.state.gov/content/travel/en/us-visas/employment/visas-canadian-mexican-usmca-professional-workers.html",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-visascreen",
+          "title": "Get the VisaScreen certificate",
+          "need": "required",
+          "text": "Nurses need a health care worker certificate for a work visa. TruMerit, the new name of CGFNS International, issues VisaScreen. It checks your education, licenses, English and exam.",
+          "detail": [
+            [
+              "Fee",
+              "$740. The certificate is valid for five years."
+            ],
+            [
+              "English for exams from May 12, 2026",
+              "IELTS 6.5 with 7 in speaking, TOEFL iBT 4.5 with 4.5 in speaking and 3.5 in the rest, OET 360 in speaking, 340 reading, 350 writing, 320 listening. At-home tests are not accepted."
+            ],
+            [
+              "Exempt from the English test",
+              "Graduates of programs taught in English in Australia, Canada except Quebec, Ireland, New Zealand, the UK and the U.S."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "cfr-212-15",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "8 CFR 212.15, health care worker certificates",
+              "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-212/section-212.15",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-visascreen",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "VisaScreen",
+              "url": "https://www.trumerit.org/services/certification/visascreen-visa-credentials-assessment/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-fees",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "Fee schedule",
+              "url": "https://www.trumerit.org/support/fee-schedule/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-faq",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "Frequently asked questions",
+              "url": "https://www.trumerit.org/faq/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "hrsa-english",
+              "publisher": "Health Resources and Services Administration",
+              "title": "English requirements for foreign healthcare workers",
+              "url": "https://www.hrsa.gov/office-global-health/foreign-healthcare-worker-requirements",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-visa",
+          "title": "Visa interview and arrival",
+          "need": "required",
+          "text": "Bring civil documents, the medical exam, VisaScreen and the job offer. Some countries are under an entry suspension, so read the box on recent changes first.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "proc-10998",
+              "publisher": "U.S. Department of State",
+              "title": "Suspension of visas for some countries, from January 1, 2026",
+              "url": "https://travel.state.gov/content/travel/en/News/visas-news/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "iv-pause",
+              "publisher": "U.S. Department of State",
+              "title": "75-country immigrant visa pause no longer in effect",
+              "url": "https://travel.state.gov/en/newsroom/visas/2026/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html",
+              "checked": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "costs": [
+        {
+          "label": "New York application",
+          "amount": 143
+        },
+        {
+          "label": "TruMerit verification for New York",
+          "amount": 425
+        },
+        {
+          "label": "NCLEX-RN registration",
+          "amount": 200
+        },
+        {
+          "label": "NCLEX international scheduling",
+          "amount": 150,
+          "optional": "abroad"
+        },
+        {
+          "label": "VisaScreen",
+          "amount": 740
+        }
+      ],
+      "notCounted": "English test, translations, school and licensing fees, fingerprints, medical exam, travel.",
+      "documents": [
+        {
+          "id": "d-passport",
+          "title": "Passport, with the same name as your exam registration",
+          "from": "Your government",
+          "sends": "you"
+        },
+        {
+          "id": "d-transcript",
+          "title": "Nursing school transcript",
+          "from": "Every nursing school you attended",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-license",
+          "title": "Validation of every nursing license, past and present",
+          "from": "Each licensing authority",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-english",
+          "title": "English score",
+          "from": "The testing agency",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-secondary",
+          "title": "Secondary school diploma, unless you finished more than 10 years ago",
+          "from": "Your school",
+          "sends": "you"
+        },
+        {
+          "id": "d-name",
+          "title": "Proof of any name change, such as a marriage certificate",
+          "from": "Your government",
+          "sends": "you"
+        },
+        {
+          "id": "d-translation",
+          "title": "Certified English translations",
+          "from": "A professional translator",
+          "sends": "you"
+        },
+        {
+          "id": "d-fingerprints",
+          "title": "Fingerprints, in the states that ask",
+          "from": "An approved vendor",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-offer",
+          "title": "Job offer and a contract you have checked",
+          "from": "The employer",
+          "sends": "you"
+        },
+        {
+          "id": "d-civil",
+          "title": "Birth, marriage and police certificates for the visa",
+          "from": "Authorities in each country you lived in",
+          "sends": "you"
+        }
+      ]
+    },
+    "CA": {
+      "path": "nurse",
+      "state": "CA",
+      "stateName": "California",
+      "steps": [
+        {
+          "id": "n-state",
+          "title": "Choose the state first",
+          "need": "required",
+          "text": "Each state board sets its own rules for the exam and the license. You are looking at California.",
+          "detail": [
+            [
+              "Education check",
+              "The Board reviews your records itself. They must come from the school, with a certified English translation. Theory and clinical practice in each subject must have been taken together, so check this before you pay."
+            ],
+            [
+              "English",
+              "The Board asks for TOEFL if your program was not taught in English. The scores on its page use the old TOEFL scale, so ask the Board which scores it accepts now."
+            ],
+            [
+              "Social Security number",
+              "A Social Security number or ITIN is needed. The Board does not process an application without one."
+            ],
+            [
+              "Also asked",
+              "Fingerprints."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "ca-rn",
+              "publisher": "California Board of Registered Nursing",
+              "title": "RN exam application",
+              "url": "https://www.rn.ca.gov/pdfs/applicants/exam-app.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "ca-rn-faq",
+              "publisher": "California Board of Registered Nursing",
+              "title": "Licensing questions",
+              "url": "https://www.rn.ca.gov/applicants/lic-faqs.shtml",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-faq",
+              "publisher": "NCSBN",
+              "title": "NCLEX frequently asked questions",
+              "url": "https://www.nclex.com/faqs.page",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-apply",
+          "title": "Apply to California",
+          "need": "required",
+          "text": "Send the application and have your school and every licensing authority send your records directly. Records you carry yourself are usually not accepted.",
+          "detail": [
+            [
+              "State fee",
+              "$750. Exam application for international graduates."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "ca-rn",
+              "publisher": "California Board of Registered Nursing",
+              "title": "RN exam application",
+              "url": "https://www.rn.ca.gov/pdfs/applicants/exam-app.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "ca-rn-faq",
+              "publisher": "California Board of Registered Nursing",
+              "title": "Licensing questions",
+              "url": "https://www.rn.ca.gov/applicants/lic-faqs.shtml",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-register",
+          "title": "Register for the NCLEX-RN",
+          "need": "required",
+          "text": "The U.S. registration fee is $200 if you register before February 1, 2027, and $350 from that day. The registration day decides, not the exam day.",
+          "detail": [
+            [
+              "Taking it abroad",
+              "Adds a $150 international scheduling fee, plus VAT in some countries. Test centers include India, the Philippines, the UK, Mexico and Türkiye."
+            ],
+            [
+              "To book a seat",
+              "You need the Authorization to Test email, which follows the board's approval."
+            ],
+            [
+              "If you do not pass",
+              "At least 45 days between attempts. Some states are stricter."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "nclex-fees",
+              "publisher": "NCSBN",
+              "title": "NCLEX fees and payment",
+              "url": "https://www.nclex.com/fees-payment.page",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-fee-change",
+              "publisher": "NCSBN",
+              "title": "NCLEX fee changes from February 1, 2027",
+              "url": "https://www.ncsbn.org/news/nclex-fee-changes-feb1",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-faq",
+              "publisher": "NCSBN",
+              "title": "NCLEX frequently asked questions",
+              "url": "https://www.nclex.com/faqs.page",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-bulletin",
+              "publisher": "NCSBN",
+              "title": "NCLEX candidate bulletin, April 2026",
+              "url": "https://www.ncsbn.org/public-files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-centers",
+              "publisher": "NCSBN",
+              "title": "International test centers, July 2026",
+              "url": "https://www.nclex.com/files/July_2026_Quarterly_International_Test_Centers_Information.pdf",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-exam",
+          "title": "Take the exam and get the license",
+          "need": "required",
+          "text": "Bring your passport. First and last name must match your registration. The current test plan runs from April 1, 2026 to March 31, 2029.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "nclex-bulletin",
+              "publisher": "NCSBN",
+              "title": "NCLEX candidate bulletin, April 2026",
+              "url": "https://www.ncsbn.org/public-files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-plan",
+              "publisher": "NCSBN",
+              "title": "NCLEX test plans",
+              "url": "https://www.nclex.com/test-plans.page",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-offer",
+          "title": "Check the job contract before you sign",
+          "need": "usual",
+          "text": "Run the offer through the contract check on this page. A long commitment with a large exit charge is easier to refuse now than later.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "nyag-acs",
+              "publisher": "New York State Attorney General",
+              "title": "$663,668 for foreign-recruited nurses, May 29, 2025",
+              "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-recovers-over-660000-foreign-recruited-nurses-exploited",
+              "checked": "2026-12-24"
+            }
+          ],
+          "link": "#check"
+        },
+        {
+          "id": "n-petition",
+          "title": "The employer files the immigrant petition",
+          "need": "required",
+          "text": "Nursing is on the government's shortage list, called Schedule A, so the employer files Form I-140 without the usual test of the job market. You need one of three: a CGFNS certificate, a full license in the state where you will work, or an NCLEX-RN pass.",
+          "detail": [
+            [
+              "Who pays for the labor certification",
+              "The employer. It may not ask you for that money."
+            ],
+            [
+              "The wait",
+              "The January 2027 Visa Bulletin could finish cases started before August 15, 2024 for most countries, November 15, 2023 for the Philippines and May 22, 2014 for India. These dates move, and can move back."
+            ],
+            [
+              "H-1B",
+              "Not the usual route for general nursing jobs. Canadian and Mexican citizens may have the TN route."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "cfr-656-5",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "20 CFR part 656 subpart B, Schedule A",
+              "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-B",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "cfr-656-15",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "20 CFR 656.15, applying under Schedule A",
+              "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-C/section-656.15",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "dol-656-faq",
+              "publisher": "U.S. Department of Labor",
+              "title": "FAQ: the payment rule covers Schedule A, which includes nurses",
+              "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/Fraud_Rule_Round2.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "visa-bulletin",
+              "publisher": "U.S. Department of State",
+              "title": "Visa Bulletin for January 2027",
+              "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tn",
+              "publisher": "U.S. Department of State",
+              "title": "TN visas for citizens of Canada and Mexico",
+              "url": "https://travel.state.gov/content/travel/en/us-visas/employment/visas-canadian-mexican-usmca-professional-workers.html",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-visascreen",
+          "title": "Get the VisaScreen certificate",
+          "need": "required",
+          "text": "Nurses need a health care worker certificate for a work visa. TruMerit, the new name of CGFNS International, issues VisaScreen. It checks your education, licenses, English and exam.",
+          "detail": [
+            [
+              "Fee",
+              "$740. The certificate is valid for five years."
+            ],
+            [
+              "English for exams from May 12, 2026",
+              "IELTS 6.5 with 7 in speaking, TOEFL iBT 4.5 with 4.5 in speaking and 3.5 in the rest, OET 360 in speaking, 340 reading, 350 writing, 320 listening. At-home tests are not accepted."
+            ],
+            [
+              "Exempt from the English test",
+              "Graduates of programs taught in English in Australia, Canada except Quebec, Ireland, New Zealand, the UK and the U.S."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "cfr-212-15",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "8 CFR 212.15, health care worker certificates",
+              "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-212/section-212.15",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-visascreen",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "VisaScreen",
+              "url": "https://www.trumerit.org/services/certification/visascreen-visa-credentials-assessment/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-fees",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "Fee schedule",
+              "url": "https://www.trumerit.org/support/fee-schedule/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-faq",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "Frequently asked questions",
+              "url": "https://www.trumerit.org/faq/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "hrsa-english",
+              "publisher": "Health Resources and Services Administration",
+              "title": "English requirements for foreign healthcare workers",
+              "url": "https://www.hrsa.gov/office-global-health/foreign-healthcare-worker-requirements",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-visa",
+          "title": "Visa interview and arrival",
+          "need": "required",
+          "text": "Bring civil documents, the medical exam, VisaScreen and the job offer. Some countries are under an entry suspension, so read the box on recent changes first.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "proc-10998",
+              "publisher": "U.S. Department of State",
+              "title": "Suspension of visas for some countries, from January 1, 2026",
+              "url": "https://travel.state.gov/content/travel/en/News/visas-news/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "iv-pause",
+              "publisher": "U.S. Department of State",
+              "title": "75-country immigrant visa pause no longer in effect",
+              "url": "https://travel.state.gov/en/newsroom/visas/2026/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html",
+              "checked": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "costs": [
+        {
+          "label": "California application",
+          "amount": 750
+        },
+        {
+          "label": "NCLEX-RN registration",
+          "amount": 200
+        },
+        {
+          "label": "NCLEX international scheduling",
+          "amount": 150,
+          "optional": "abroad"
+        },
+        {
+          "label": "VisaScreen",
+          "amount": 740
+        }
+      ],
+      "notCounted": "English test, translations, school and licensing fees, fingerprints, medical exam, travel.",
+      "documents": [
+        {
+          "id": "d-passport",
+          "title": "Passport, with the same name as your exam registration",
+          "from": "Your government",
+          "sends": "you"
+        },
+        {
+          "id": "d-transcript",
+          "title": "Nursing school transcript",
+          "from": "Every nursing school you attended",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-license",
+          "title": "Validation of every nursing license, past and present",
+          "from": "Each licensing authority",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-english",
+          "title": "English score",
+          "from": "The testing agency",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-secondary",
+          "title": "Secondary school diploma, unless you finished more than 10 years ago",
+          "from": "Your school",
+          "sends": "you"
+        },
+        {
+          "id": "d-name",
+          "title": "Proof of any name change, such as a marriage certificate",
+          "from": "Your government",
+          "sends": "you"
+        },
+        {
+          "id": "d-translation",
+          "title": "Certified English translations",
+          "from": "A professional translator",
+          "sends": "you"
+        },
+        {
+          "id": "d-fingerprints",
+          "title": "Fingerprints, in the states that ask",
+          "from": "An approved vendor",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-offer",
+          "title": "Job offer and a contract you have checked",
+          "from": "The employer",
+          "sends": "you"
+        },
+        {
+          "id": "d-civil",
+          "title": "Birth, marriage and police certificates for the visa",
+          "from": "Authorities in each country you lived in",
+          "sends": "you"
+        }
+      ]
+    },
+    "TX": {
+      "path": "nurse",
+      "state": "TX",
+      "stateName": "Texas",
+      "steps": [
+        {
+          "id": "n-state",
+          "title": "Choose the state first",
+          "need": "required",
+          "text": "Each state board sets its own rules for the exam and the license. You are looking at Texas.",
+          "detail": [
+            [
+              "Education check",
+              "A full education report from an approved service: TruMerit, ERES, Josef Silny or The Evaluation Company."
+            ],
+            [
+              "English",
+              "Needed if your program was not in English. IELTS 6.5 with 7 in speaking, or TOEFL iBT 4.5 with 4.5 in speaking and 3.5 in the rest, or OET, PTE or MET at the listed scores."
+            ],
+            [
+              "Social Security number",
+              "Not a barrier. There is a separate fingerprint route for people without one."
+            ],
+            [
+              "Also asked",
+              "The Nursing Jurisprudence Exam and a fingerprint check. You must have practiced as a nurse, or graduated, in the last four years."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "tx-rn",
+              "publisher": "Texas Board of Nursing",
+              "title": "License by examination",
+              "url": "https://www.bon.texas.gov/licensure_examination.asp.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tx-english",
+              "publisher": "Texas Board of Nursing",
+              "title": "Approved English exams",
+              "url": "https://www.bon.texas.gov/approved-english-proficiency-exams.asp.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tx-ces",
+              "publisher": "Texas Board of Nursing",
+              "title": "Credential evaluation services",
+              "url": "https://www.bon.texas.gov/bon-ces.asp.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tx-fees",
+              "publisher": "Texas Board of Nursing",
+              "title": "Fees",
+              "url": "https://www.bon.texas.gov/forms_fees.asp.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tx-ssn",
+              "publisher": "Texas Board of Nursing",
+              "title": "Fingerprints without a Social Security number",
+              "url": "https://www.bon.texas.gov/pdfs/forms_pdfs/applications_pdfs/CBCFPNOSSN.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-ces",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "CES professional report",
+              "url": "https://www.trumerit.org/services/credentials-evaluation/credentials-evaluation-service-professional-report/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-faq",
+              "publisher": "NCSBN",
+              "title": "NCLEX frequently asked questions",
+              "url": "https://www.nclex.com/faqs.page",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-apply",
+          "title": "Apply to Texas",
+          "need": "required",
+          "text": "Send the application and have your school and every licensing authority send your records directly. Records you carry yourself are usually not accepted.",
+          "detail": [
+            [
+              "State fee",
+              "$75. Exam application, state law exam included. The page shows no separate fee for international graduates."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "tx-rn",
+              "publisher": "Texas Board of Nursing",
+              "title": "License by examination",
+              "url": "https://www.bon.texas.gov/licensure_examination.asp.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tx-english",
+              "publisher": "Texas Board of Nursing",
+              "title": "Approved English exams",
+              "url": "https://www.bon.texas.gov/approved-english-proficiency-exams.asp.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tx-ces",
+              "publisher": "Texas Board of Nursing",
+              "title": "Credential evaluation services",
+              "url": "https://www.bon.texas.gov/bon-ces.asp.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tx-fees",
+              "publisher": "Texas Board of Nursing",
+              "title": "Fees",
+              "url": "https://www.bon.texas.gov/forms_fees.asp.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tx-ssn",
+              "publisher": "Texas Board of Nursing",
+              "title": "Fingerprints without a Social Security number",
+              "url": "https://www.bon.texas.gov/pdfs/forms_pdfs/applications_pdfs/CBCFPNOSSN.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-ces",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "CES professional report",
+              "url": "https://www.trumerit.org/services/credentials-evaluation/credentials-evaluation-service-professional-report/",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-register",
+          "title": "Register for the NCLEX-RN",
+          "need": "required",
+          "text": "The U.S. registration fee is $200 if you register before February 1, 2027, and $350 from that day. The registration day decides, not the exam day.",
+          "detail": [
+            [
+              "Taking it abroad",
+              "Adds a $150 international scheduling fee, plus VAT in some countries. Test centers include India, the Philippines, the UK, Mexico and Türkiye."
+            ],
+            [
+              "To book a seat",
+              "You need the Authorization to Test email, which follows the board's approval."
+            ],
+            [
+              "If you do not pass",
+              "At least 45 days between attempts. Some states are stricter."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "nclex-fees",
+              "publisher": "NCSBN",
+              "title": "NCLEX fees and payment",
+              "url": "https://www.nclex.com/fees-payment.page",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-fee-change",
+              "publisher": "NCSBN",
+              "title": "NCLEX fee changes from February 1, 2027",
+              "url": "https://www.ncsbn.org/news/nclex-fee-changes-feb1",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-faq",
+              "publisher": "NCSBN",
+              "title": "NCLEX frequently asked questions",
+              "url": "https://www.nclex.com/faqs.page",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-bulletin",
+              "publisher": "NCSBN",
+              "title": "NCLEX candidate bulletin, April 2026",
+              "url": "https://www.ncsbn.org/public-files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-centers",
+              "publisher": "NCSBN",
+              "title": "International test centers, July 2026",
+              "url": "https://www.nclex.com/files/July_2026_Quarterly_International_Test_Centers_Information.pdf",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-exam",
+          "title": "Take the exam and get the license",
+          "need": "required",
+          "text": "Bring your passport. First and last name must match your registration. The current test plan runs from April 1, 2026 to March 31, 2029.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "nclex-bulletin",
+              "publisher": "NCSBN",
+              "title": "NCLEX candidate bulletin, April 2026",
+              "url": "https://www.ncsbn.org/public-files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-plan",
+              "publisher": "NCSBN",
+              "title": "NCLEX test plans",
+              "url": "https://www.nclex.com/test-plans.page",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-offer",
+          "title": "Check the job contract before you sign",
+          "need": "usual",
+          "text": "Run the offer through the contract check on this page. A long commitment with a large exit charge is easier to refuse now than later.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "nyag-acs",
+              "publisher": "New York State Attorney General",
+              "title": "$663,668 for foreign-recruited nurses, May 29, 2025",
+              "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-recovers-over-660000-foreign-recruited-nurses-exploited",
+              "checked": "2026-12-24"
+            }
+          ],
+          "link": "#check"
+        },
+        {
+          "id": "n-petition",
+          "title": "The employer files the immigrant petition",
+          "need": "required",
+          "text": "Nursing is on the government's shortage list, called Schedule A, so the employer files Form I-140 without the usual test of the job market. You need one of three: a CGFNS certificate, a full license in the state where you will work, or an NCLEX-RN pass.",
+          "detail": [
+            [
+              "Who pays for the labor certification",
+              "The employer. It may not ask you for that money."
+            ],
+            [
+              "The wait",
+              "The January 2027 Visa Bulletin could finish cases started before August 15, 2024 for most countries, November 15, 2023 for the Philippines and May 22, 2014 for India. These dates move, and can move back."
+            ],
+            [
+              "H-1B",
+              "Not the usual route for general nursing jobs. Canadian and Mexican citizens may have the TN route."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "cfr-656-5",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "20 CFR part 656 subpart B, Schedule A",
+              "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-B",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "cfr-656-15",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "20 CFR 656.15, applying under Schedule A",
+              "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-C/section-656.15",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "dol-656-faq",
+              "publisher": "U.S. Department of Labor",
+              "title": "FAQ: the payment rule covers Schedule A, which includes nurses",
+              "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/Fraud_Rule_Round2.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "visa-bulletin",
+              "publisher": "U.S. Department of State",
+              "title": "Visa Bulletin for January 2027",
+              "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tn",
+              "publisher": "U.S. Department of State",
+              "title": "TN visas for citizens of Canada and Mexico",
+              "url": "https://travel.state.gov/content/travel/en/us-visas/employment/visas-canadian-mexican-usmca-professional-workers.html",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-visascreen",
+          "title": "Get the VisaScreen certificate",
+          "need": "required",
+          "text": "Nurses need a health care worker certificate for a work visa. TruMerit, the new name of CGFNS International, issues VisaScreen. It checks your education, licenses, English and exam.",
+          "detail": [
+            [
+              "Fee",
+              "$740. The certificate is valid for five years."
+            ],
+            [
+              "English for exams from May 12, 2026",
+              "IELTS 6.5 with 7 in speaking, TOEFL iBT 4.5 with 4.5 in speaking and 3.5 in the rest, OET 360 in speaking, 340 reading, 350 writing, 320 listening. At-home tests are not accepted."
+            ],
+            [
+              "Exempt from the English test",
+              "Graduates of programs taught in English in Australia, Canada except Quebec, Ireland, New Zealand, the UK and the U.S."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "cfr-212-15",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "8 CFR 212.15, health care worker certificates",
+              "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-212/section-212.15",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-visascreen",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "VisaScreen",
+              "url": "https://www.trumerit.org/services/certification/visascreen-visa-credentials-assessment/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-fees",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "Fee schedule",
+              "url": "https://www.trumerit.org/support/fee-schedule/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-faq",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "Frequently asked questions",
+              "url": "https://www.trumerit.org/faq/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "hrsa-english",
+              "publisher": "Health Resources and Services Administration",
+              "title": "English requirements for foreign healthcare workers",
+              "url": "https://www.hrsa.gov/office-global-health/foreign-healthcare-worker-requirements",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-visa",
+          "title": "Visa interview and arrival",
+          "need": "required",
+          "text": "Bring civil documents, the medical exam, VisaScreen and the job offer. Some countries are under an entry suspension, so read the box on recent changes first.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "proc-10998",
+              "publisher": "U.S. Department of State",
+              "title": "Suspension of visas for some countries, from January 1, 2026",
+              "url": "https://travel.state.gov/content/travel/en/News/visas-news/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "iv-pause",
+              "publisher": "U.S. Department of State",
+              "title": "75-country immigrant visa pause no longer in effect",
+              "url": "https://travel.state.gov/en/newsroom/visas/2026/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html",
+              "checked": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "costs": [
+        {
+          "label": "Texas application",
+          "amount": 75
+        },
+        {
+          "label": "TruMerit CES professional report",
+          "amount": 485
+        },
+        {
+          "label": "NCLEX-RN registration",
+          "amount": 200
+        },
+        {
+          "label": "NCLEX international scheduling",
+          "amount": 150,
+          "optional": "abroad"
+        },
+        {
+          "label": "VisaScreen",
+          "amount": 740
+        }
+      ],
+      "notCounted": "English test, translations, school and licensing fees, fingerprints, medical exam, travel.",
+      "documents": [
+        {
+          "id": "d-passport",
+          "title": "Passport, with the same name as your exam registration",
+          "from": "Your government",
+          "sends": "you"
+        },
+        {
+          "id": "d-transcript",
+          "title": "Nursing school transcript",
+          "from": "Every nursing school you attended",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-license",
+          "title": "Validation of every nursing license, past and present",
+          "from": "Each licensing authority",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-english",
+          "title": "English score",
+          "from": "The testing agency",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-secondary",
+          "title": "Secondary school diploma, unless you finished more than 10 years ago",
+          "from": "Your school",
+          "sends": "you"
+        },
+        {
+          "id": "d-name",
+          "title": "Proof of any name change, such as a marriage certificate",
+          "from": "Your government",
+          "sends": "you"
+        },
+        {
+          "id": "d-translation",
+          "title": "Certified English translations",
+          "from": "A professional translator",
+          "sends": "you"
+        },
+        {
+          "id": "d-fingerprints",
+          "title": "Fingerprints, in the states that ask",
+          "from": "An approved vendor",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-offer",
+          "title": "Job offer and a contract you have checked",
+          "from": "The employer",
+          "sends": "you"
+        },
+        {
+          "id": "d-civil",
+          "title": "Birth, marriage and police certificates for the visa",
+          "from": "Authorities in each country you lived in",
+          "sends": "you"
+        }
+      ]
+    },
+    "FL": {
+      "path": "nurse",
+      "state": "FL",
+      "stateName": "Florida",
+      "steps": [
+        {
+          "id": "n-state",
+          "title": "Choose the state first",
+          "need": "required",
+          "text": "Each state board sets its own rules for the exam and the license. You are looking at Florida.",
+          "detail": [
+            [
+              "Education check",
+              "A full review by an agency on the Board's list, such as TruMerit, ERES or Josef Silny."
+            ],
+            [
+              "English",
+              "Needed if textbooks and teaching were not in English. IELTS 6.5 with 7.0 in speaking, OET 300, or TOEFL 4.5 on the new scale, among others."
+            ],
+            [
+              "Social Security number",
+              "Not needed to apply or take the exam. Needed before the license is issued."
+            ],
+            [
+              "Also asked",
+              "Livescan fingerprints. After three failed attempts in a row, a remedial course."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "fl-rn",
+              "publisher": "Florida Board of Nursing",
+              "title": "RN and LPN license",
+              "url": "https://floridasnursing.gov/nurse-rn-lpn/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "fl-app",
+              "publisher": "Florida Board of Nursing",
+              "title": "Exam application, June 2026",
+              "url": "https://floridasnursing.gov/applications/nursing-examination-app.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "fl-edu",
+              "publisher": "Florida Board of Nursing",
+              "title": "Nurses educated outside the U.S.",
+              "url": "https://floridasnursing.gov/forms/licensure-info-edu-outside-us.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-ces",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "CES professional report",
+              "url": "https://www.trumerit.org/services/credentials-evaluation/credentials-evaluation-service-professional-report/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-faq",
+              "publisher": "NCSBN",
+              "title": "NCLEX frequently asked questions",
+              "url": "https://www.nclex.com/faqs.page",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-apply",
+          "title": "Apply to Florida",
+          "need": "required",
+          "text": "Send the application and have your school and every licensing authority send your records directly. Records you carry yourself are usually not accepted.",
+          "detail": [
+            [
+              "State fee",
+              "$110. Exam application."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "fl-rn",
+              "publisher": "Florida Board of Nursing",
+              "title": "RN and LPN license",
+              "url": "https://floridasnursing.gov/nurse-rn-lpn/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "fl-app",
+              "publisher": "Florida Board of Nursing",
+              "title": "Exam application, June 2026",
+              "url": "https://floridasnursing.gov/applications/nursing-examination-app.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "fl-edu",
+              "publisher": "Florida Board of Nursing",
+              "title": "Nurses educated outside the U.S.",
+              "url": "https://floridasnursing.gov/forms/licensure-info-edu-outside-us.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-ces",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "CES professional report",
+              "url": "https://www.trumerit.org/services/credentials-evaluation/credentials-evaluation-service-professional-report/",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-register",
+          "title": "Register for the NCLEX-RN",
+          "need": "required",
+          "text": "The U.S. registration fee is $200 if you register before February 1, 2027, and $350 from that day. The registration day decides, not the exam day.",
+          "detail": [
+            [
+              "Taking it abroad",
+              "Adds a $150 international scheduling fee, plus VAT in some countries. Test centers include India, the Philippines, the UK, Mexico and Türkiye."
+            ],
+            [
+              "To book a seat",
+              "You need the Authorization to Test email, which follows the board's approval."
+            ],
+            [
+              "If you do not pass",
+              "At least 45 days between attempts. Some states are stricter."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "nclex-fees",
+              "publisher": "NCSBN",
+              "title": "NCLEX fees and payment",
+              "url": "https://www.nclex.com/fees-payment.page",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-fee-change",
+              "publisher": "NCSBN",
+              "title": "NCLEX fee changes from February 1, 2027",
+              "url": "https://www.ncsbn.org/news/nclex-fee-changes-feb1",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-faq",
+              "publisher": "NCSBN",
+              "title": "NCLEX frequently asked questions",
+              "url": "https://www.nclex.com/faqs.page",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-bulletin",
+              "publisher": "NCSBN",
+              "title": "NCLEX candidate bulletin, April 2026",
+              "url": "https://www.ncsbn.org/public-files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-centers",
+              "publisher": "NCSBN",
+              "title": "International test centers, July 2026",
+              "url": "https://www.nclex.com/files/July_2026_Quarterly_International_Test_Centers_Information.pdf",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-exam",
+          "title": "Take the exam and get the license",
+          "need": "required",
+          "text": "Bring your passport. First and last name must match your registration. The current test plan runs from April 1, 2026 to March 31, 2029.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "nclex-bulletin",
+              "publisher": "NCSBN",
+              "title": "NCLEX candidate bulletin, April 2026",
+              "url": "https://www.ncsbn.org/public-files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-plan",
+              "publisher": "NCSBN",
+              "title": "NCLEX test plans",
+              "url": "https://www.nclex.com/test-plans.page",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-offer",
+          "title": "Check the job contract before you sign",
+          "need": "usual",
+          "text": "Run the offer through the contract check on this page. A long commitment with a large exit charge is easier to refuse now than later.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "nyag-acs",
+              "publisher": "New York State Attorney General",
+              "title": "$663,668 for foreign-recruited nurses, May 29, 2025",
+              "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-recovers-over-660000-foreign-recruited-nurses-exploited",
+              "checked": "2026-12-24"
+            }
+          ],
+          "link": "#check"
+        },
+        {
+          "id": "n-petition",
+          "title": "The employer files the immigrant petition",
+          "need": "required",
+          "text": "Nursing is on the government's shortage list, called Schedule A, so the employer files Form I-140 without the usual test of the job market. You need one of three: a CGFNS certificate, a full license in the state where you will work, or an NCLEX-RN pass.",
+          "detail": [
+            [
+              "Who pays for the labor certification",
+              "The employer. It may not ask you for that money."
+            ],
+            [
+              "The wait",
+              "The January 2027 Visa Bulletin could finish cases started before August 15, 2024 for most countries, November 15, 2023 for the Philippines and May 22, 2014 for India. These dates move, and can move back."
+            ],
+            [
+              "H-1B",
+              "Not the usual route for general nursing jobs. Canadian and Mexican citizens may have the TN route."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "cfr-656-5",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "20 CFR part 656 subpart B, Schedule A",
+              "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-B",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "cfr-656-15",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "20 CFR 656.15, applying under Schedule A",
+              "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-C/section-656.15",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "dol-656-faq",
+              "publisher": "U.S. Department of Labor",
+              "title": "FAQ: the payment rule covers Schedule A, which includes nurses",
+              "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/Fraud_Rule_Round2.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "visa-bulletin",
+              "publisher": "U.S. Department of State",
+              "title": "Visa Bulletin for January 2027",
+              "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tn",
+              "publisher": "U.S. Department of State",
+              "title": "TN visas for citizens of Canada and Mexico",
+              "url": "https://travel.state.gov/content/travel/en/us-visas/employment/visas-canadian-mexican-usmca-professional-workers.html",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-visascreen",
+          "title": "Get the VisaScreen certificate",
+          "need": "required",
+          "text": "Nurses need a health care worker certificate for a work visa. TruMerit, the new name of CGFNS International, issues VisaScreen. It checks your education, licenses, English and exam.",
+          "detail": [
+            [
+              "Fee",
+              "$740. The certificate is valid for five years."
+            ],
+            [
+              "English for exams from May 12, 2026",
+              "IELTS 6.5 with 7 in speaking, TOEFL iBT 4.5 with 4.5 in speaking and 3.5 in the rest, OET 360 in speaking, 340 reading, 350 writing, 320 listening. At-home tests are not accepted."
+            ],
+            [
+              "Exempt from the English test",
+              "Graduates of programs taught in English in Australia, Canada except Quebec, Ireland, New Zealand, the UK and the U.S."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "cfr-212-15",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "8 CFR 212.15, health care worker certificates",
+              "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-212/section-212.15",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-visascreen",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "VisaScreen",
+              "url": "https://www.trumerit.org/services/certification/visascreen-visa-credentials-assessment/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-fees",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "Fee schedule",
+              "url": "https://www.trumerit.org/support/fee-schedule/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-faq",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "Frequently asked questions",
+              "url": "https://www.trumerit.org/faq/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "hrsa-english",
+              "publisher": "Health Resources and Services Administration",
+              "title": "English requirements for foreign healthcare workers",
+              "url": "https://www.hrsa.gov/office-global-health/foreign-healthcare-worker-requirements",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-visa",
+          "title": "Visa interview and arrival",
+          "need": "required",
+          "text": "Bring civil documents, the medical exam, VisaScreen and the job offer. Some countries are under an entry suspension, so read the box on recent changes first.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "proc-10998",
+              "publisher": "U.S. Department of State",
+              "title": "Suspension of visas for some countries, from January 1, 2026",
+              "url": "https://travel.state.gov/content/travel/en/News/visas-news/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "iv-pause",
+              "publisher": "U.S. Department of State",
+              "title": "75-country immigrant visa pause no longer in effect",
+              "url": "https://travel.state.gov/en/newsroom/visas/2026/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html",
+              "checked": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "costs": [
+        {
+          "label": "Florida application",
+          "amount": 110
+        },
+        {
+          "label": "TruMerit CES professional report",
+          "amount": 485
+        },
+        {
+          "label": "NCLEX-RN registration",
+          "amount": 200
+        },
+        {
+          "label": "NCLEX international scheduling",
+          "amount": 150,
+          "optional": "abroad"
+        },
+        {
+          "label": "VisaScreen",
+          "amount": 740
+        }
+      ],
+      "notCounted": "English test, translations, school and licensing fees, fingerprints, medical exam, travel.",
+      "documents": [
+        {
+          "id": "d-passport",
+          "title": "Passport, with the same name as your exam registration",
+          "from": "Your government",
+          "sends": "you"
+        },
+        {
+          "id": "d-transcript",
+          "title": "Nursing school transcript",
+          "from": "Every nursing school you attended",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-license",
+          "title": "Validation of every nursing license, past and present",
+          "from": "Each licensing authority",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-english",
+          "title": "English score",
+          "from": "The testing agency",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-secondary",
+          "title": "Secondary school diploma, unless you finished more than 10 years ago",
+          "from": "Your school",
+          "sends": "you"
+        },
+        {
+          "id": "d-name",
+          "title": "Proof of any name change, such as a marriage certificate",
+          "from": "Your government",
+          "sends": "you"
+        },
+        {
+          "id": "d-translation",
+          "title": "Certified English translations",
+          "from": "A professional translator",
+          "sends": "you"
+        },
+        {
+          "id": "d-fingerprints",
+          "title": "Fingerprints, in the states that ask",
+          "from": "An approved vendor",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-offer",
+          "title": "Job offer and a contract you have checked",
+          "from": "The employer",
+          "sends": "you"
+        },
+        {
+          "id": "d-civil",
+          "title": "Birth, marriage and police certificates for the visa",
+          "from": "Authorities in each country you lived in",
+          "sends": "you"
+        }
+      ]
+    },
+    "IL": {
+      "path": "nurse",
+      "state": "IL",
+      "stateName": "Illinois",
+      "steps": [
+        {
+          "id": "n-state",
+          "title": "Choose the state first",
+          "need": "required",
+          "text": "Each state board sets its own rules for the exam and the license. You are looking at Illinois.",
+          "detail": [
+            [
+              "Education check",
+              "An evaluation from TruMerit, ERES, Josef Silny, The Evaluation Company or IEE. Applications go through Continental Testing Services."
+            ],
+            [
+              "English",
+              "Needed if English is not your first language. Two official pages list different scores, so confirm them with Continental Testing Services first."
+            ],
+            [
+              "Social Security number",
+              "Without one, you file the state's affidavit."
+            ],
+            [
+              "Also asked",
+              "Fingerprints taken within 60 days before you apply. You have three years to finish the application."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "il-cts",
+              "publisher": "Continental Testing Services for Illinois",
+              "title": "Requirements for internationally educated nurses, May 2025",
+              "url": "https://www.continentaltesting.net/downloads/Internationally%20educated%20nurse%20requirements%20May%2013%202025.pdf?v=1",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "il-app",
+              "publisher": "Illinois Department of Financial and Professional Regulation",
+              "title": "RN exam application",
+              "url": "https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/renewals/apply/forms/RN-EX.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "il-fee",
+              "publisher": "Continental Testing Services for Illinois",
+              "title": "Nursing exam applications",
+              "url": "https://www.continentaltesting.net/Profession/Index/10",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-ces",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "CES professional report",
+              "url": "https://www.trumerit.org/services/credentials-evaluation/credentials-evaluation-service-professional-report/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-faq",
+              "publisher": "NCSBN",
+              "title": "NCLEX frequently asked questions",
+              "url": "https://www.nclex.com/faqs.page",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-apply",
+          "title": "Apply to Illinois",
+          "need": "required",
+          "text": "Send the application and have your school and every licensing authority send your records directly. Records you carry yourself are usually not accepted.",
+          "detail": [
+            [
+              "State fee",
+              "$107. Exam application. The license fee is separate, listed as $50."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "il-cts",
+              "publisher": "Continental Testing Services for Illinois",
+              "title": "Requirements for internationally educated nurses, May 2025",
+              "url": "https://www.continentaltesting.net/downloads/Internationally%20educated%20nurse%20requirements%20May%2013%202025.pdf?v=1",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "il-app",
+              "publisher": "Illinois Department of Financial and Professional Regulation",
+              "title": "RN exam application",
+              "url": "https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/renewals/apply/forms/RN-EX.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "il-fee",
+              "publisher": "Continental Testing Services for Illinois",
+              "title": "Nursing exam applications",
+              "url": "https://www.continentaltesting.net/Profession/Index/10",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-ces",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "CES professional report",
+              "url": "https://www.trumerit.org/services/credentials-evaluation/credentials-evaluation-service-professional-report/",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-register",
+          "title": "Register for the NCLEX-RN",
+          "need": "required",
+          "text": "The U.S. registration fee is $200 if you register before February 1, 2027, and $350 from that day. The registration day decides, not the exam day.",
+          "detail": [
+            [
+              "Taking it abroad",
+              "Adds a $150 international scheduling fee, plus VAT in some countries. Test centers include India, the Philippines, the UK, Mexico and Türkiye."
+            ],
+            [
+              "To book a seat",
+              "You need the Authorization to Test email, which follows the board's approval."
+            ],
+            [
+              "If you do not pass",
+              "At least 45 days between attempts. Some states are stricter."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "nclex-fees",
+              "publisher": "NCSBN",
+              "title": "NCLEX fees and payment",
+              "url": "https://www.nclex.com/fees-payment.page",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-fee-change",
+              "publisher": "NCSBN",
+              "title": "NCLEX fee changes from February 1, 2027",
+              "url": "https://www.ncsbn.org/news/nclex-fee-changes-feb1",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-faq",
+              "publisher": "NCSBN",
+              "title": "NCLEX frequently asked questions",
+              "url": "https://www.nclex.com/faqs.page",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-bulletin",
+              "publisher": "NCSBN",
+              "title": "NCLEX candidate bulletin, April 2026",
+              "url": "https://www.ncsbn.org/public-files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-centers",
+              "publisher": "NCSBN",
+              "title": "International test centers, July 2026",
+              "url": "https://www.nclex.com/files/July_2026_Quarterly_International_Test_Centers_Information.pdf",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-exam",
+          "title": "Take the exam and get the license",
+          "need": "required",
+          "text": "Bring your passport. First and last name must match your registration. The current test plan runs from April 1, 2026 to March 31, 2029.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "nclex-bulletin",
+              "publisher": "NCSBN",
+              "title": "NCLEX candidate bulletin, April 2026",
+              "url": "https://www.ncsbn.org/public-files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "nclex-plan",
+              "publisher": "NCSBN",
+              "title": "NCLEX test plans",
+              "url": "https://www.nclex.com/test-plans.page",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-offer",
+          "title": "Check the job contract before you sign",
+          "need": "usual",
+          "text": "Run the offer through the contract check on this page. A long commitment with a large exit charge is easier to refuse now than later.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "nyag-acs",
+              "publisher": "New York State Attorney General",
+              "title": "$663,668 for foreign-recruited nurses, May 29, 2025",
+              "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-recovers-over-660000-foreign-recruited-nurses-exploited",
+              "checked": "2026-12-24"
+            }
+          ],
+          "link": "#check"
+        },
+        {
+          "id": "n-petition",
+          "title": "The employer files the immigrant petition",
+          "need": "required",
+          "text": "Nursing is on the government's shortage list, called Schedule A, so the employer files Form I-140 without the usual test of the job market. You need one of three: a CGFNS certificate, a full license in the state where you will work, or an NCLEX-RN pass.",
+          "detail": [
+            [
+              "Who pays for the labor certification",
+              "The employer. It may not ask you for that money."
+            ],
+            [
+              "The wait",
+              "The January 2027 Visa Bulletin could finish cases started before August 15, 2024 for most countries, November 15, 2023 for the Philippines and May 22, 2014 for India. These dates move, and can move back."
+            ],
+            [
+              "H-1B",
+              "Not the usual route for general nursing jobs. Canadian and Mexican citizens may have the TN route."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "cfr-656-5",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "20 CFR part 656 subpart B, Schedule A",
+              "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-B",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "cfr-656-15",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "20 CFR 656.15, applying under Schedule A",
+              "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-C/section-656.15",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "dol-656-faq",
+              "publisher": "U.S. Department of Labor",
+              "title": "FAQ: the payment rule covers Schedule A, which includes nurses",
+              "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/Fraud_Rule_Round2.pdf",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "visa-bulletin",
+              "publisher": "U.S. Department of State",
+              "title": "Visa Bulletin for January 2027",
+              "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tn",
+              "publisher": "U.S. Department of State",
+              "title": "TN visas for citizens of Canada and Mexico",
+              "url": "https://travel.state.gov/content/travel/en/us-visas/employment/visas-canadian-mexican-usmca-professional-workers.html",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-visascreen",
+          "title": "Get the VisaScreen certificate",
+          "need": "required",
+          "text": "Nurses need a health care worker certificate for a work visa. TruMerit, the new name of CGFNS International, issues VisaScreen. It checks your education, licenses, English and exam.",
+          "detail": [
+            [
+              "Fee",
+              "$740. The certificate is valid for five years."
+            ],
+            [
+              "English for exams from May 12, 2026",
+              "IELTS 6.5 with 7 in speaking, TOEFL iBT 4.5 with 4.5 in speaking and 3.5 in the rest, OET 360 in speaking, 340 reading, 350 writing, 320 listening. At-home tests are not accepted."
+            ],
+            [
+              "Exempt from the English test",
+              "Graduates of programs taught in English in Australia, Canada except Quebec, Ireland, New Zealand, the UK and the U.S."
+            ]
+          ],
+          "sources": [
+            {
+              "id": "cfr-212-15",
+              "publisher": "Code of Federal Regulations, eCFR",
+              "title": "8 CFR 212.15, health care worker certificates",
+              "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-212/section-212.15",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-visascreen",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "VisaScreen",
+              "url": "https://www.trumerit.org/services/certification/visascreen-visa-credentials-assessment/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-fees",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "Fee schedule",
+              "url": "https://www.trumerit.org/support/fee-schedule/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "tm-faq",
+              "publisher": "TruMerit, formerly CGFNS International",
+              "title": "Frequently asked questions",
+              "url": "https://www.trumerit.org/faq/",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "hrsa-english",
+              "publisher": "Health Resources and Services Administration",
+              "title": "English requirements for foreign healthcare workers",
+              "url": "https://www.hrsa.gov/office-global-health/foreign-healthcare-worker-requirements",
+              "checked": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "n-visa",
+          "title": "Visa interview and arrival",
+          "need": "required",
+          "text": "Bring civil documents, the medical exam, VisaScreen and the job offer. Some countries are under an entry suspension, so read the box on recent changes first.",
+          "detail": [],
+          "sources": [
+            {
+              "id": "proc-10998",
+              "publisher": "U.S. Department of State",
+              "title": "Suspension of visas for some countries, from January 1, 2026",
+              "url": "https://travel.state.gov/content/travel/en/News/visas-news/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html",
+              "checked": "2026-12-24"
+            },
+            {
+              "id": "iv-pause",
+              "publisher": "U.S. Department of State",
+              "title": "75-country immigrant visa pause no longer in effect",
+              "url": "https://travel.state.gov/en/newsroom/visas/2026/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html",
+              "checked": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "costs": [
+        {
+          "label": "Illinois application",
+          "amount": 107
+        },
+        {
+          "label": "TruMerit CES professional report",
+          "amount": 485
+        },
+        {
+          "label": "NCLEX-RN registration",
+          "amount": 200
+        },
+        {
+          "label": "NCLEX international scheduling",
+          "amount": 150,
+          "optional": "abroad"
+        },
+        {
+          "label": "VisaScreen",
+          "amount": 740
+        }
+      ],
+      "notCounted": "English test, translations, school and licensing fees, fingerprints, medical exam, travel.",
+      "documents": [
+        {
+          "id": "d-passport",
+          "title": "Passport, with the same name as your exam registration",
+          "from": "Your government",
+          "sends": "you"
+        },
+        {
+          "id": "d-transcript",
+          "title": "Nursing school transcript",
+          "from": "Every nursing school you attended",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-license",
+          "title": "Validation of every nursing license, past and present",
+          "from": "Each licensing authority",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-english",
+          "title": "English score",
+          "from": "The testing agency",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-secondary",
+          "title": "Secondary school diploma, unless you finished more than 10 years ago",
+          "from": "Your school",
+          "sends": "you"
+        },
+        {
+          "id": "d-name",
+          "title": "Proof of any name change, such as a marriage certificate",
+          "from": "Your government",
+          "sends": "you"
+        },
+        {
+          "id": "d-translation",
+          "title": "Certified English translations",
+          "from": "A professional translator",
+          "sends": "you"
+        },
+        {
+          "id": "d-fingerprints",
+          "title": "Fingerprints, in the states that ask",
+          "from": "An approved vendor",
+          "sends": "issuer"
+        },
+        {
+          "id": "d-offer",
+          "title": "Job offer and a contract you have checked",
+          "from": "The employer",
+          "sends": "you"
+        },
+        {
+          "id": "d-civil",
+          "title": "Birth, marriage and police certificates for the visa",
+          "from": "Authorities in each country you lived in",
+          "sends": "you"
+        }
+      ]
+    }
+  },
+  "doctor": {
+    "path": "doctor",
+    "state": null,
+    "stateName": null,
+    "steps": [
+      {
+        "id": "m-school",
+        "title": "Check your medical school",
+        "need": "required",
+        "text": "Find your school in the World Directory of Medical Schools and open its Sponsor Notes. The ECFMG note must be there and must cover your graduation year. Without it you cannot be certified.",
+        "detail": [],
+        "sources": [
+          {
+            "id": "wdoms",
+            "publisher": "World Directory of Medical Schools",
+            "title": "School search",
+            "url": "https://www.wdoms.org/",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "ecfmg-req",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "Requirements for certification",
+            "url": "https://www.ecfmg.org/ib/certification-requirements.html",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "ecfmg-cert",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "ECFMG Certification",
+            "url": "https://www.ecfmg.org/certification/",
+            "checked": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "id": "m-account",
+        "title": "Open MyIntealth and apply for ECFMG Certification",
+        "need": "required",
+        "text": "You prove your identity in an online notary session, then apply. ECFMG must accept the application before your first exam.",
+        "detail": [
+          [
+            "Fees",
+            "$110 for the account, $580 for the application, $220 to verify the diploma and transcript."
+          ],
+          [
+            "Skip this",
+            "EPIC is a separate service. You do not need it for certification."
+          ]
+        ],
+        "sources": [
+          {
+            "id": "ecfmg-account",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "Opening a MyIntealth account",
+            "url": "https://www.ecfmg.org/online-services/account-establishment.html",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "ecfmg-fees",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "Fees",
+            "url": "https://www.ecfmg.org/fees/",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "ecfmg-epic",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "Primary source verification and EPIC",
+            "url": "https://www.ecfmg.org/psv/",
+            "checked": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "id": "m-step1",
+        "title": "Pass Step 1 and Step 2 CK, in either order",
+        "need": "required",
+        "text": "Since January 12, 2026 you register for every Step with the FSMB, not ECFMG. Step 1 is pass or fail. Step 2 CK needs 218.",
+        "detail": [
+          [
+            "Fees",
+            "$695 for each. Outside the U.S. and Canada add $210 for Step 1 and $235 for Step 2 CK, plus tax in India."
+          ],
+          [
+            "Attempts",
+            "Four per Step in total, and no more than three in 12 months."
+          ],
+          [
+            "Seven years",
+            "All the exam requirements must be met within seven years of the first pass."
+          ]
+        ],
+        "sources": [
+          {
+            "id": "ecfmg-fsmb",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "FSMB now manages USMLE services for IMGs",
+            "url": "https://www.ecfmg.org/news/2026/01/12/phase-one-of-usmle-service-transition-is-complete-all-usmle-step-exam-services-for-imgs-now-managed-by-fsmb/",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "usmle-start",
+            "publisher": "Federation of State Medical Boards",
+            "title": "Getting started with USMLE",
+            "url": "https://www.fsmb.org/usmle/getting-started-with-usmle/",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "usmle-fees",
+            "publisher": "Federation of State Medical Boards",
+            "title": "USMLE application fees, 2026 and 2027",
+            "url": "https://www.fsmb.org/usmle/usmle-application-fees",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "usmle-region",
+            "publisher": "USMLE",
+            "title": "How to apply, region fees",
+            "url": "https://www.usmle.org/apply-exams",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "usmle-scores",
+            "publisher": "USMLE",
+            "title": "Results and scoring",
+            "url": "https://www.usmle.org/scores-transcripts/examination-results-and-scoring",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "usmle-questions",
+            "publisher": "USMLE",
+            "title": "Common questions",
+            "url": "https://www.usmle.org/common-questions",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "usmle-bulletin",
+            "publisher": "USMLE",
+            "title": "2027 Bulletin of Information",
+            "url": "https://www.usmle.org/sites/default/files/2026-08/2027Bulletin.pdf",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "ecfmg-seven",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "Seven-year limit",
+            "url": "https://www.ecfmg.org/ib/time-limit-complete-exams.html",
+            "checked": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "id": "m-pathway",
+        "title": "Show clinical and communication skills",
+        "need": "required",
+        "text": "You need one ECFMG Pathway and the OET Medicine exam. Pathway 1 is for doctors who held a full license abroad at any time on or after January 1, 2022. Others depend on your school, and Pathway 6 uses an evaluation by licensed physicians.",
+        "detail": [
+          [
+            "For the 2027 Match",
+            "Pathway applications and OET scores are due January 31, 2027. We found no published rules for the 2028 Match yet."
+          ],
+          [
+            "OET Medicine",
+            "At least 350 in listening, reading and speaking and 300 in writing, in one sitting."
+          ],
+          [
+            "Fee",
+            "$945 for the Pathway. OET is paid to OET."
+          ]
+        ],
+        "sources": [
+          {
+            "id": "ecfmg-pathways",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "Pathways for the 2027 Match",
+            "url": "https://www.ecfmg.org/certification-pathways/",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "ecfmg-oet",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "OET Medicine",
+            "url": "https://www.ecfmg.org/certification-pathways/oet.html",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "ecfmg-fees",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "Fees",
+            "url": "https://www.ecfmg.org/fees/",
+            "checked": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "id": "m-cert",
+        "title": "Receive the ECFMG Certificate",
+        "need": "required",
+        "text": "Your final diploma must be verified by the school itself. You need the certificate to start an accredited residency, to take Step 3 and to be licensed.",
+        "detail": [],
+        "sources": [
+          {
+            "id": "ecfmg-cert",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "ECFMG Certification",
+            "url": "https://www.ecfmg.org/certification/",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "ecfmg-verify",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "Verification of credentials",
+            "url": "https://www.ecfmg.org/ib/credentials-verification.html",
+            "checked": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "id": "m-match",
+        "title": "Apply through ERAS and the Match",
+        "need": "usual",
+        "text": "For the 2027 Match, standard registration ends January 29, rank lists are due March 3 at 9 pm Eastern and Match Day is March 19. If you are starting now, plan for a later year.",
+        "detail": [
+          [
+            "The odds, honestly",
+            "In the 2026 Main Match, 6,733 of 11,944 active applicants who were not U.S. citizens and graduated abroad matched to a first-year position. That is 56.4 percent."
+          ],
+          [
+            "Fees",
+            "$185 for the ERAS token, $11 for each of the first 30 programs per specialty, then $30 each. $85 for Match registration."
+          ]
+        ],
+        "sources": [
+          {
+            "id": "nrmp-dates",
+            "publisher": "National Resident Matching Program",
+            "title": "2027 Main Residency Match calendar",
+            "url": "https://www.nrmp.org/match-calendars/main-residency-applicants/",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "nrmp-2026",
+            "publisher": "National Resident Matching Program",
+            "title": "Results and Data, 2026 Main Residency Match",
+            "url": "https://www.nrmp.org/wp-content/uploads/2026/05/Main_Match_Results_and_Data-2026.pdf",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "nrmp-fees",
+            "publisher": "National Resident Matching Program",
+            "title": "Match fees",
+            "url": "https://www.nrmp.org/intro-to-the-match/match-fees/",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "eras-dates",
+            "publisher": "Association of American Medical Colleges",
+            "title": "ERAS 2027 timeline for IMGs",
+            "url": "https://students-residents.aamc.org/eras-tools-and-worksheets-residency-applicants/2027-eras-residency-timeline-international-medical-graduates-img",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "eras-fees",
+            "publisher": "Association of American Medical Colleges",
+            "title": "ERAS fees",
+            "url": "https://students-residents.aamc.org/applying-residencies-eras/fees-eras-residency-applications",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "ecfmg-fees",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "Fees",
+            "url": "https://www.ecfmg.org/fees/",
+            "checked": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "id": "m-visa",
+        "title": "Get the residency visa",
+        "need": "required",
+        "text": "There are two main routes. The J-1 is sponsored by ECFMG. It needs a Statement of Need from your country's health ministry, sent directly, and usually brings a two-year return rule. For an H-1B you normally need Step 3 first.",
+        "detail": [
+          [
+            "J-1 fee",
+            "$370, plus $220 to the government."
+          ]
+        ],
+        "sources": [
+          {
+            "id": "cfr-62-27",
+            "publisher": "Code of Federal Regulations, eCFR",
+            "title": "22 CFR 62.27, J-1 physicians",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-G/part-62/subpart-B/section-62.27",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "ecfmg-j1",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "J-1 sponsorship checklist",
+            "url": "https://www.ecfmg.org/evsp/initial-accredited.pdf",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "j1-waiver",
+            "publisher": "U.S. Department of State",
+            "title": "Two-year rule and waivers",
+            "url": "https://travel.state.gov/content/travel/en/us-visas/study/exchange/waiver-of-the-exchange-visitor/eligibility.html",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "uscis-afm",
+            "publisher": "U.S. Citizenship and Immigration Services",
+            "title": "Field manual chapter 31, physicians on H-1B",
+            "url": "https://www.uscis.gov/sites/default/files/document/policy-manual-afm/afm31-external.pdf",
+            "checked": "2026-12-24",
+            "note": "An older manual that USCIS says it is replacing."
+          },
+          {
+            "id": "ecfmg-fees",
+            "publisher": "ECFMG, a division of Intealth",
+            "title": "Fees",
+            "url": "https://www.ecfmg.org/fees/",
+            "checked": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "id": "m-licence",
+        "title": "Finish training and get the state license",
+        "need": "required",
+        "text": "Step 3 is given only in the U.S. and its territories and needs a 200. New York asks for three years of postgraduate training from graduates of most foreign schools. California asks for 24 months.",
+        "detail": [
+          [
+            "Step 3 fee",
+            "$955."
+          ],
+          [
+            "Without a U.S. residency",
+            "Texas and Florida have limited routes for experienced doctors with a job offer. The conditions are strict and do not give you a visa."
+          ]
+        ],
+        "sources": [
+          {
+            "id": "usmle-scores",
+            "publisher": "USMLE",
+            "title": "Results and scoring",
+            "url": "https://www.usmle.org/scores-transcripts/examination-results-and-scoring",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "usmle-bulletin",
+            "publisher": "USMLE",
+            "title": "2027 Bulletin of Information",
+            "url": "https://www.usmle.org/sites/default/files/2026-08/2027Bulletin.pdf",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "usmle-fees",
+            "publisher": "Federation of State Medical Boards",
+            "title": "USMLE application fees, 2026 and 2027",
+            "url": "https://www.fsmb.org/usmle/usmle-application-fees",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "ny-md",
+            "publisher": "New York State Education Department",
+            "title": "New York physician license",
+            "url": "https://www.op.nysed.gov/professions/physicians/license-requirements",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "ca-md",
+            "publisher": "Medical Board of California",
+            "title": "California physician license",
+            "url": "https://www.mbc.ca.gov/Download/Forms/ps-information.pdf",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "tx-md",
+            "publisher": "Texas Medical Board",
+            "title": "Provisional license for foreign physicians",
+            "url": "https://www.tmb.texas.gov/apply-renew/physician/physician-apply/foreign-physician-provisional",
+            "checked": "2026-12-24"
+          },
+          {
+            "id": "fl-md",
+            "publisher": "Florida Senate",
+            "title": "Florida Statutes 458.311",
+            "url": "https://www.flsenate.gov/Laws/Statutes/2026/458.311",
+            "checked": "2026-12-24"
+          }
+        ]
+      }
+    ],
+    "costs": [
+      {
+        "label": "MyIntealth account",
+        "amount": 110
+      },
+      {
+        "label": "ECFMG application",
+        "amount": 580
+      },
+      {
+        "label": "Diploma and transcript verification",
+        "amount": 220
+      },
+      {
+        "label": "Step 1",
+        "amount": 695
+      },
+      {
+        "label": "Step 2 CK",
+        "amount": 695
+      },
+      {
+        "label": "Exam region fees, Step 1 and Step 2 CK",
+        "amount": 445,
+        "optional": "abroad"
+      },
+      {
+        "label": "ECFMG Pathway",
+        "amount": 945
+      }
+    ],
+    "notCounted": "OET Medicine, translations, school fees, ERAS and Match fees, Step 3, visa and travel.",
+    "documents": [
+      {
+        "id": "p-passport",
+        "title": "Current passport. Your name at ECFMG, FSMB and the test center must match it exactly",
+        "from": "Your government",
+        "sends": "you"
+      },
+      {
+        "id": "p-diploma",
+        "title": "Final medical diploma, in the original language. Upload a copy, never mail the original",
+        "from": "Your medical school",
+        "sends": "you"
+      },
+      {
+        "id": "p-transcript",
+        "title": "Final transcript. ECFMG asks the school for it",
+        "from": "Your medical school",
+        "sends": "issuer"
+      },
+      {
+        "id": "p-translation",
+        "title": "Official English translations. You may not translate your own documents",
+        "from": "A professional translator or official",
+        "sends": "you"
+      },
+      {
+        "id": "p-name",
+        "title": "Proof that links the names, if your diploma shows another one",
+        "from": "Your government or a court",
+        "sends": "you"
+      },
+      {
+        "id": "p-license",
+        "title": "Proof of your license abroad, for Pathway 1",
+        "from": "The licensing authority",
+        "sends": "issuer",
+        "note": "Check the Pathway page for the exact form."
+      },
+      {
+        "id": "p-letters",
+        "title": "Recommendation letters for ERAS",
+        "from": "Each writer, through the AAMC portal",
+        "sends": "issuer"
+      },
+      {
+        "id": "p-mspe",
+        "title": "Medical school performance evaluation (MSPE)",
+        "from": "Your medical school, or you if it does not use the portal",
+        "sends": "issuer"
+      },
+      {
+        "id": "p-need",
+        "title": "Statement of Need for a J-1",
+        "from": "Your country's Ministry of Health",
+        "sends": "issuer"
+      },
+      {
+        "id": "p-cv",
+        "title": "CV with no unexplained gaps",
+        "from": "You",
+        "sends": "you"
+      }
+    ]
+  },
+  "recentChanges": [
+    {
+      "title": "NCLEX costs more from February 1, 2027",
+      "text": "The U.S. registration fee goes from $200 to $350.",
+      "who": "nurse",
+      "sources": [
+        {
+          "id": "nclex-fee-change",
+          "publisher": "NCSBN",
+          "title": "NCLEX fee changes from February 1, 2027",
+          "url": "https://www.ncsbn.org/news/nclex-fee-changes-feb1",
+          "checked": "2026-12-24"
+        },
+        {
+          "id": "nclex-fees",
+          "publisher": "NCSBN",
+          "title": "NCLEX fees and payment",
+          "url": "https://www.nclex.com/fees-payment.page",
+          "checked": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "title": "Doctors register for USMLE with FSMB",
+      "text": "ECFMG stopped handling exam registration on January 12, 2026.",
+      "who": "doctor",
+      "sources": [
+        {
+          "id": "ecfmg-fsmb",
+          "publisher": "ECFMG, a division of Intealth",
+          "title": "FSMB now manages USMLE services for IMGs",
+          "url": "https://www.ecfmg.org/news/2026/01/12/phase-one-of-usmle-service-transition-is-complete-all-usmle-step-exam-services-for-imgs-now-managed-by-fsmb/",
+          "checked": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "title": "Entry is suspended for some countries",
+      "text": "A proclamation in force since January 1, 2026 limits visas for citizens of a list of countries. The page we read lists no exception for nurses or doctors. Check your country on the official page.",
+      "who": "both",
+      "sources": [
+        {
+          "id": "proc-10998",
+          "publisher": "U.S. Department of State",
+          "title": "Suspension of visas for some countries, from January 1, 2026",
+          "url": "https://travel.state.gov/content/travel/en/News/visas-news/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html",
+          "checked": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "title": "The 75-country immigrant visa pause ended",
+      "text": "The State Department says it has not been in effect since August 21, 2026, after a court order. The case may continue.",
+      "who": "both",
+      "sources": [
+        {
+          "id": "iv-pause",
+          "publisher": "U.S. Department of State",
+          "title": "75-country immigrant visa pause no longer in effect",
+          "url": "https://travel.state.gov/en/newsroom/visas/2026/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html",
+          "checked": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "title": "The $100,000 payment for some new H-1B petitions",
+      "text": "It was extended to September 2027 on paper. Courts have blocked it and appeals are open, according to legal news. We found no official page that confirms today's status.",
+      "who": "both",
+      "sources": [
+        {
+          "id": "h1b-proc",
+          "publisher": "Federal Register",
+          "title": "Proclamation on some new H-1B petitions, September 2026",
+          "url": "https://www.federalregister.gov/documents/2026/09/23/2026-19554/restriction-on-entry-of-certain-nonimmigrant-workers",
+          "checked": "2026-12-24"
+        },
+        {
+          "id": "h1b-courts",
+          "publisher": "National Law Review, not an official source",
+          "title": "Where the H-1B payment stands, December 17, 2026",
+          "url": "https://natlawreview.com/article/dead-or-alive-where-h-1b-payment-and-proposed-h-1b-and-opt-fees-stand",
+          "checked": "2026-12-24"
+        }
+      ]
+    }
+  ]
+}
