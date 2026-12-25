@@ -431,7 +431,7 @@ class Page {
       slider.setAttribute("aria-valuetext", `${this.month} months, ${usd(cost)}`);
       chart.replaceChildren(this.exitChart(x));
     };
-    slider.addEventListener("input", update);
+    slider.addEventListener("input", () => { chart.classList.add("is-drawn"); update(); });
     const red = this.report.findings.find((f) => f.rule === "exit_fee" && f.level === "red");
     const bar = red && red.laws.find((l) => l.verdict === "bars");
     box.replaceChildren(

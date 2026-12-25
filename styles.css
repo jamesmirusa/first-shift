@@ -294,6 +294,7 @@ del { color: #8a4a45; text-decoration-thickness: 2px; text-decoration-color: var
 main > section.leaving { background: linear-gradient(180deg, rgb(7 19 31 / 0.86), rgb(7 19 31 / 0.94)), url("film/plate-night.webp") center / cover; }
 main > section.leaving > * { max-width: 1296px; margin-inline: auto; }
 .exit-chart .line { stroke-dasharray: 1; stroke-dashoffset: 1; } .leaving.is-seen .exit-chart .line { stroke-dashoffset: 0; animation: trace 1.6s var(--ease); }
+.leaving.is-seen .exit-chart.is-drawn .line { animation: none; }
 @keyframes trace { from { stroke-dashoffset: 1; } }
 .exit-chart .line-a { fill: none; stroke: var(--glow); stroke-width: 3; stroke-dasharray: 8 6; }
 .offers { margin-top: 44px; display: grid; gap: 18px; } .offers-text p { color: #cfdcea; max-width: 60ch; margin-top: 4px; }
